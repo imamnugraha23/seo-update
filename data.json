@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-11-28T04:59:34.206026+00:00",
+  "updatedAt": "2026-11-28T14:12:54.766596+00:00",
   "items": [
+    {
+      "title": "Core Updates, Ranking Feedback, Google-Agent & WordPress – SEO Pulse via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
+      "date": "2026-11-28T13:00:00+00:00",
+      "description": "This week’s SEO Pulse covers Google’s core updates and ranking feedback, Google-Agent access, WordPress’s shrinking share, and Salesforce’s take on SEO. The post Core Updates, Ranking Feedback, Google-Agent &#038; WordPress – SEO Pulse appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
     {
       "title": "Know What To Fix Before Scaling AI Agents For AEO In 2027 via @sejournal, @hethr_campbell",
       "link": "https://www.searchenginejournal.com/know-what-to-fix-before-scaling-ai-agents-for-aeo-in-2027/598837/",
@@ -14,10 +26,10 @@
       ]
     },
     {
-      "title": "Google’s 404 Guide Says 410s Generally Get Crawled Less Often via @sejournal, @MattGSouthern",
+      "title": "Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-404-guide-410-crawl-frequency/599287/",
       "date": "2026-11-27T20:26:24+00:00",
-      "description": "Google moved its 404 guidance into Search Central and now says 410s generally get crawled less often, while treating both codes the same for indexing. The post Google&#8217;s 404 Guide Says 410s Generally Get Crawled Less Often appeared first on Search Engine Journal .",
+      "description": "Google moved its 404 guidance into Search Central and now says 410s generally get crawled less often, while treating both codes the same for indexing. The post Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -402,18 +414,6 @@
       "link": "https://www.searchenginejournal.com/google-november-2026-core-update-complete/598751/",
       "date": "2026-11-24T14:48:46+00:00",
       "description": "Google’s November 2026 core update finished Nov. 24, just before a holiday week that could complicate Search Console comparisons for retailers. The post Google Confirms November 2026 Core Update Is Complete appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Bing’s AI Cites Support Pages, PDFs & Staff Bios – 883,313 Citations Analyzed via @sejournal, @dodgejd",
-      "link": "https://www.searchenginejournal.com/what-bings-ai-actually-cites-883000-citations-analyzed/595708/",
-      "date": "2026-11-24T13:00:08+00:00",
-      "description": "An analysis of 883,000 Bing AI citations shows overlooked PDFs, app pages, and support content earn citations and deserve a place in content audits. The post Bing’s AI Cites Support Pages, PDFs &amp; Staff Bios – 883,313 Citations Analyzed appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
