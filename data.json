@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-11-29T11:00:18.060514+00:00",
+  "updatedAt": "2026-11-29T19:14:37.049740+00:00",
   "items": [
+    {
+      "title": "Google Search Ranking Volatility - The Calm Before The Storm",
+      "link": "https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html",
+      "date": "2026-11-29T13:59:00+00:00",
+      "description": "Google just completed the rollout of the Google November 2026 core update and then preannounced the December 2026 core update. Additionally, Google released new search ranking documentation, including new information on AI ranking and linking, and more. The big question every SEO is asking is: how big will this Google December 2026 core update be?",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "One Core Update Ends, Another’s Due & A ‘Goodbye SEO’ Post – SEO Pulse via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
@@ -342,18 +354,6 @@
       "link": "https://www.seroundtable.com/google-ads-dynamically-scoring-conversion-values-42609.html",
       "date": "2026-11-25T12:51:00+00:00",
       "description": "Ginny Marvin, the Google Ads Liaison, said that the Google Ads platform \"we strongly encourage\" \"dynamically scoring conversion values\" and they do not consider it a \"hack\" of any kind. \"Optimizing for deep conversion actions and feeding high-fidelity, first-party data is the best way to steer the system to what you value most,\" she added.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Bing Image Search Ask Visual Search Button",
-      "link": "https://www.seroundtable.com/bing-search-ask-visual-search-image-button-42590.html",
-      "date": "2026-11-25T12:41:00+00:00",
-      "description": "Microsoft seems to be testing a new button when you overlay your mouse cursor over an image in the Bing Search results. Previously, a visual search button took you to a new screen when clicked; now, an Ask button lets you add context to your query for that image search.",
       "source": "Search Engine Roundtable",
       "tags": [
         "Google",
