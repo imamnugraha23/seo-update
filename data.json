@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-11-29T19:14:37.049740+00:00",
+  "updatedAt": "2026-11-30T01:23:44.564954+00:00",
   "items": [
+    {
+      "title": "Click Data Coming To Google Search Console Generative Al Report",
+      "link": "https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html",
+      "date": "2026-11-29T19:10:00+00:00",
+      "description": "In the coming weeks, Google will add click data to reports for its Search Console Generative AI features report, according to an anonymous source. Google will likely roll this out slowly, I'd guess via NDA, to a number of Search Console users and then expand access to this data to all over time.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Google Search Ranking Volatility - The Calm Before The Storm",
       "link": "https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html",
@@ -347,18 +359,6 @@
         "SEO",
         "AI Search",
         "Ads"
-      ]
-    },
-    {
-      "title": "Google Ads Encourages Dynamically Scoring Conversion Values Hack",
-      "link": "https://www.seroundtable.com/google-ads-dynamically-scoring-conversion-values-42609.html",
-      "date": "2026-11-25T12:51:00+00:00",
-      "description": "Ginny Marvin, the Google Ads Liaison, said that the Google Ads platform \"we strongly encourage\" \"dynamically scoring conversion values\" and they do not consider it a \"hack\" of any kind. \"Optimizing for deep conversion actions and feeding high-fidelity, first-party data is the best way to steer the system to what you value most,\" she added.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
