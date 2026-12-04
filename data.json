@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-03T13:27:44.409158+00:00",
+  "updatedAt": "2026-12-04T08:24:17.379796+00:00",
   "items": [
+    {
+      "title": "Google’s UK AI Click Tag Is Already Showing Up In Shared Links via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/",
+      "date": "2026-12-04T02:57:41+00:00",
+      "description": "A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check. The post Google&#8217;s UK AI Click Tag Is Already Showing Up In Shared Links appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google’s Core Update Saw Blog Traffic Fall As Store Pages Gained via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
+      "date": "2026-12-04T02:24:36+00:00",
+      "description": "Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks. The post Google&#8217;s Core Update Saw Blog Traffic Fall As Store Pages Gained appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google Aggregator & Supplier Features Can Show In AI Mode / AI Overviews",
+      "link": "https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html",
+      "date": "2026-12-04T02:13:00+00:00",
+      "description": "Google updated the aggregator feature and supplier feature help documentation to state that these features can also in the AI Mode and AI Overviews results within Google Search. This follows Google's update to the ecosystem carousel documentation earlier today, which added AI Mode support.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
+      "link": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
+      "date": "2026-12-04T02:02:00+00:00",
+      "description": "Google AI Mode in Google Search now offers the latest Gemini model, Gemini 4 Neon, for Google AI Pro & Ultra subscribers. Google announced Gemini 4 Neon a couple of weeks ago and it is now finally in Google AI Mode.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Your AI Shopping Assistant Chooses From What The Store Hands It via @sejournal, @slobodanmanic",
+      "link": "https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/",
+      "date": "2026-12-03T20:00:57+00:00",
+      "description": "Advertisers pay Walmart for sales, and Walmart helps choose what customers see. It has not said that changes for Meta's Muse. The post Your AI Shopping Assistant Chooses From What The Store Hands It appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Comparison Shopping Service (CSS) To Control Google Shopping Ads Carousel",
+      "link": "https://www.seroundtable.com/css-google-shopping-carousel-changes-42679.html",
+      "date": "2026-12-03T18:45:00+00:00",
+      "description": "I am hearing rumors of really big changes coming to the Google Shopping carousel within most of the European regions where instead of competing for individual ad positions within a Google Shopping Ads carousel, Comparison Shopping Services (CSSs) will now compete to display their own version of the entire Google Shopping Ads carousel.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Why Google Keeps Choosing A Different Canonical & When To Let It – Ask An SEO via @sejournal, @HelenPollitt1",
+      "link": "https://www.searchenginejournal.com/why-google-keeps-choosing-a-different-canonical-when-to-let-it-ask-an-seo/599275/",
+      "date": "2026-12-03T18:00:09+00:00",
+      "description": "Learn why Google keeps choosing a different canonical from the one you’ve specified and when you should stop trying to force it The post Why Google Keeps Choosing A Different Canonical &#038; When To Let It – Ask An SEO appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Lost Followers With Google Search Profile Favorites Change - It's Migrating",
+      "link": "https://www.seroundtable.com/lost-followers-google-search-profile-favorites-42678.html",
+      "date": "2026-12-03T17:57:00+00:00",
+      "description": "If you lost followers on your publisher or creators Google Search Profile, you are not alone. This is due to the new Favorites feature that is combining the preferred sources and follow feature and the data is still migrating. Rajan Patel from Google said on X, \"We're migrating things over carefully, but I recognize this in between state isn't ideal.\"",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different via @sejournal, @DuaneForrester",
+      "link": "https://www.searchenginejournal.com/google-openai-and-microsoft-now-report-ai-visibility-and-each-one-counts-something-different/599330/",
+      "date": "2026-12-03T15:00:20+00:00",
+      "description": "Search Console, ChatGPT’s Business Hub, and Bing Webmaster Tools Ai visibility first-party count – why the three will never agree. The post Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Daily Search Forum Recap: December 3, 2026",
+      "link": "https://www.seroundtable.com/recap-12-03-2026-42674.html",
+      "date": "2026-12-03T15:00:00+00:00",
+      "description": "Here is a recap of what happened in the search forums today...",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "The Panda-Style Update Happened – Google Called It The November Core Update via @sejournal, @TaylorDanRW",
       "link": "https://www.searchenginejournal.com/the-panda-style-update-happened-google-called-it-the-november-core-update/599767/",
@@ -98,10 +218,10 @@
       ]
     },
     {
-      "title": "AI Referrals Convert 72% Better Than Non-AI Traffic On Cyber Monday via @sejournal, @MattGSouthern",
+      "title": "AI Referrals Generate 2X Non-AI Revenue Per Visit On Cyber Monday via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/cyber-monday-ai-visits-converted-better-than-other-traffic/599983/",
       "date": "2026-12-02T20:47:52+00:00",
-      "description": "Visits from AI tools brought retailers more revenue per visit than other traffic on Cyber Monday, and the gap widened from a year earlier. The post AI Referrals Convert 72% Better Than Non-AI Traffic On Cyber Monday appeared first on Search Engine Journal .",
+      "description": "Visits from AI tools brought retailers more revenue per visit than other traffic on Cyber Monday, and the gap widened from a year earlier. The post AI Referrals Generate 2X Non-AI Revenue Per Visit On Cyber Monday appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -170,10 +290,10 @@
       ]
     },
     {
-      "title": "Ease Off PPC Budgets After Cyber Monday – Then Hit The Gas Twice Before Christmas via @sejournal, @gregjarboe",
+      "title": "Cut PPC Budgets After Cyber Monday – 2 More Peaks Come Before Christmas via @sejournal, @gregjarboe",
       "link": "https://www.searchenginejournal.com/ease-off-ppc-budgets-after-cyber-monday-then-hit-the-gas-twice-before-christmas/599419/",
       "date": "2026-12-02T15:00:34+00:00",
-      "description": "Retailers can trim PPC budgets as Cyber Week discounts fade and save that spend for the shipping cutoff rush and the final in-store push. The post Ease Off PPC Budgets After Cyber Monday – Then Hit The Gas Twice Before Christmas appeared first on Search Engine Journal .",
+      "description": "Retailers can trim PPC budgets as Cyber Week discounts fade and save that spend for the shipping cutoff rush and the final in-store push. The post Cut PPC Budgets After Cyber Monday – 2 More Peaks Come Before Christmas appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -230,54 +350,6 @@
       ]
     },
     {
-      "title": "Google AI Overviews For Brands & Its Reputation Management Concerns",
-      "link": "https://www.seroundtable.com/google-ai-overviews-reputation-management-42635.html",
-      "date": "2026-12-02T12:41:00+00:00",
-      "description": "As you know, Google is showing AI Overviews for brand names now, often and they almost always show up on the right side. But did you know these AI Overviews sometimes don't say the most positive things about your brand?",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Ads AI Disclosure Label: Ad Created Or Edited With AI",
-      "link": "https://www.seroundtable.com/google-ai-disclosure-ad-label-42656.html",
-      "date": "2026-12-02T12:31:00+00:00",
-      "description": "We know Google Ads labels some ads with AI labels, such as made with AI or edited with AI. Here is a new label format that says \"AI Disclosure: Ad created or edited with AI.\"",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google AI Mode & AI Overview Click Through Rates Aren't Bad For All",
-      "link": "https://www.seroundtable.com/google-ai-mode-ai-overview-ctr-42658.html",
-      "date": "2026-12-02T12:21:00+00:00",
-      "description": "Google finally provided click and click-through rate data in Google Search Console for AI Mode and AI Overviews, i.e. generative AI search features, and the click-through rates being shared online are a big mix from some saying they are worse than normal search, some saying they are the same, and some saying they are even better. The truth is, it depends on the query and the content and if that AI response warrants a click or not.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "December 2026 Google Webmaster Report",
-      "link": "https://www.seroundtable.com/december-2026-google-webmaster-report-42657.html",
-      "date": "2026-12-02T12:11:00+00:00",
-      "description": "Welcome to the December 2026 Google Webmaster Report where I recap the most significant Google organic stories over the past month. Of course, there is the upcoming and pre-announced December core update and the completed November core update...",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Google’s AI Distillation Reports Add New Context To SERP Poisoning via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/googles-ai-distillation-reports-add-new-context-to-serp-poisoning/599773/",
       "date": "2026-12-02T11:52:57+00:00",
@@ -290,10 +362,10 @@
       ]
     },
     {
-      "title": "Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check via @sejournal, @MattGSouthern",
+      "title": "Google’s New AI Click Data: Early Numbers From Real Websites via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/",
       "date": "2026-12-01T21:12:15+00:00",
-      "description": "An early 10-site check put the combined click-through rate from AI Overviews and AI Mode well below web search. The post Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check appeared first on Search Engine Journal .",
+      "description": "An early 10-site check put the combined click-through rate from AI Overviews and AI Mode well below web search. The post Google’s New AI Click Data: Early Numbers From Real Websites appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -338,70 +410,10 @@
       ]
     },
     {
-      "title": "Daily Search Forum Recap: December 1, 2026",
-      "link": "https://www.seroundtable.com/recap-12-01-2026-42653.html",
-      "date": "2026-12-01T15:00:00+00:00",
-      "description": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. It's here, we got the Google AI Mode, AI Overview click data in Google Search Console, with query groups...",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Google Merges Preferred Sources & Discover Follows Into Favorites via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/",
       "date": "2026-12-01T13:45:25+00:00",
       "description": "Preferred Sources and Discover follows are becoming Favorites, one feature that will apply across Top Stories, AI features and Discover. Search profiles expand. The post Google Merges Preferred Sources &#038; Discover Follows Into Favorites appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google Breaks Out AI Overview & AI Mode Clicks In Search Console via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
-      "date": "2026-12-01T13:30:18+00:00",
-      "description": "Search Console breaks out clicks and click-through rate from AI Overviews and AI Mode, with AI query groups and an AI impression share figure coming. The post Google Breaks Out AI Overview &amp; AI Mode Clicks In Search Console appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Conductor’s AJ Kieffer On The Cost Of Getting AI Adoption Wrong via @sejournal, @hethr_campbell",
-      "link": "https://www.searchenginejournal.com/conductors-aj-kieffer-on-the-cost-of-getting-ai-adoption-wrong/599011/",
-      "date": "2026-12-01T13:00:23+00:00",
-      "description": "Conductor’s AJ Kieffer explains on SEJ Podcast why frontline managers should set automation requirements and what he asks AI vendors before buying. The post Conductor&#8217;s AJ Kieffer On The Cost Of Getting AI Adoption Wrong appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar] via @sejournal, @hethr_campbell",
-      "link": "https://www.searchenginejournal.com/local-seo-in-2027-which-kpis-should-guide-your-strategy/599515/",
-      "date": "2026-12-01T08:45:01+00:00",
-      "description": "Learn how AI discovery changes local SEO priorities and which visibility KPIs to track beyond rankings. Join Alchemer on December 15 at 2 PM ET. The post Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar] appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm? via @sejournal, @EraseDotCom",
-      "link": "https://www.searchenginejournal.com/remove-negative-search-results-erase-spa/594582/",
-      "date": "2026-12-01T06:00:14+00:00",
-      "description": "A client just sent you a link they want gone. Here's when to handle it yourself, when to call a lawyer, and more. The post Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm? appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -431,18 +443,6 @@
         "Google",
         "SEO",
         "Technical"
-      ]
-    },
-    {
-      "title": "Google’s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled via @sejournal, @gregjarboe",
-      "link": "https://www.searchenginejournal.com/googles-10-q-says-cpcs-rose-4-one-advertiser-says-costs-tripled/598148/",
-      "date": "2026-11-30T20:00:19+00:00",
-      "description": "Check whether higher click prices or slipping ad positions are driving up your Google Ads costs before you move your budget. The post Google&#8217;s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
       ]
     },
     {
