@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:14:10.632107+00:00",
+  "updatedAt": "2026-12-05T23:16:11.019182+00:00",
   "items": [
     {
       "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
@@ -38,10 +38,10 @@
       ]
     },
     {
-      "title": "Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
+      "title": "Google Explains Where Structured Data Fits In AI Mode via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
       "date": "2026-12-04T17:08:08+00:00",
-      "description": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly appeared first on Search Engine Journal .",
+      "description": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google Explains Where Structured Data Fits In AI Mode appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
