@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-06T13:31:23.309250+00:00",
+  "updatedAt": "2026-12-06T21:30:08.007568+00:00",
   "items": [
+    {
+      "title": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
+      "link": "https://www.seroundtable.com/google-search-interview-2027-42695.html",
+      "date": "2026-12-06T15:55:00+00:00",
+      "description": "Aleyda Solis sat down with John Mueller, Martin Splitt, and Daniel Waisberg of the Google Search team for an hour-long interview. Aleyda summed up the interview on her blog if you don't want to watch the whole interview, but the key points that I liked were how Google decides what Search Console features to release and also what SEOs should prioritize for 2027.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
@@ -311,18 +323,6 @@
         "SEO",
         "AI Search",
         "Ads"
-      ]
-    },
-    {
-      "title": "Daily Search Forum Recap: December 3, 2026",
-      "link": "https://www.seroundtable.com/recap-12-03-2026-42674.html",
-      "date": "2026-12-03T15:00:00+00:00",
-      "description": "Here is a recap of what happened in the search forums today...",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
