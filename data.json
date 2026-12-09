@@ -1,11 +1,95 @@
 {
-  "updatedAt": "2026-12-09T00:59:21.640844+00:00",
+  "updatedAt": "2026-12-09T12:47:19.319625+00:00",
   "items": [
     {
-      "title": "Google’s Nick Fox: Discovery Ads Pilot Is In Its Early Stages via @sejournal, @MattGSouthern",
+      "title": "Google Published New Research On Blocking GEO AI SEO Spam via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/google-search-inject/600766/",
+      "date": "2026-12-09T12:33:15+00:00",
+      "description": "Google's SearchInject research identifies a way to detect and exclude content intended to manipulate AI Search. The post Google Published New Research On Blocking GEO AI SEO Spam appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google Shopping Ads With AI Label",
+      "link": "https://www.seroundtable.com/google-shopping-ads-ai-label-42711.html",
+      "date": "2026-12-09T12:31:00+00:00",
+      "description": "We've covered AI labels within Google Ads many times, but here is a version of the AI disclosure label on Google Shopping Ads. This just has a circle with an i next to the AI text as the label in the Shopping Ads carousel in Google Search.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Search Iterating To Get It Right For Creators",
+      "link": "https://www.seroundtable.com/google-iterating-search-42719.html",
+      "date": "2026-12-09T12:21:00+00:00",
+      "description": "Rajan Patel, Vice President of Engineering for Search at Google, said the company is working on making search and the AI search features better for creators. He said, \"We hear the feedback and are iterating to get it right,\" adding, \"We're working on it.\"",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "ChatGPT Business Hub Disables Updating Logo",
+      "link": "https://www.seroundtable.com/chatgpt-business-hub-logo-42724.html",
+      "date": "2026-12-09T12:18:00+00:00",
+      "description": "OpenAI updated its ChatGPT Business Hub help documentation to add a note that businesses cannot update their business logos at this time. It is not clear how long it will be until the ChatGPT Business Hub allows this but that is what the document now says.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google: Blocking Crawling Of Explicit Videos May Demote All Explicit Pages, Not Just Videos",
+      "link": "https://www.seroundtable.com/google-explicit-video-demotion-42722.html",
+      "date": "2026-12-09T12:11:00+00:00",
+      "description": "Google updated its SEO guidelines for explicit content to state that blocking Googlebot from accessing explicit videos can cause Google Search to demote all explicit pages, not just video pages.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google: How & What People Searched In 2026",
+      "link": "https://www.seroundtable.com/google-search-trends-2026-42723.html",
+      "date": "2026-12-09T12:04:00+00:00",
+      "description": "Google not only shared its top trending searches for 2026, as it does every year-end, but also showed how people are searching in 2026 and how that has changed compared with previous years.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes",
+      "link": "https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/",
+      "date": "2026-12-09T06:00:43+00:00",
+      "description": "Which AI visibility gap should you fix first? See how to rank missing mentions, uncited pages, and technical issues, then check whether the fixes helped. The post AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
       "date": "2026-12-08T23:05:08+00:00",
-      "description": "Google says it's piloting discovery ads for early research questions and that rebuilding ads for AI search will take time. The post Google&#8217;s Nick Fox: Discovery Ads Pilot Is In Its Early Stages appeared first on Search Engine Journal .",
+      "description": "Google says it's piloting ads for early research questions and that rebuilding ads for AI search will take time. The post Google Tests Ads For Early Research Questions In Search appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -26,10 +110,10 @@
       ]
     },
     {
-      "title": "How Did My 2026 SEO (AEO/GEO) Predictions Age? via @sejournal, @chrisgreenseo",
+      "title": "5 AI Search Predictions For 2026 Revisited – Fewer Clicks Was The Easy One via @sejournal, @chrisgreenseo",
       "link": "https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/",
       "date": "2026-12-08T20:00:27+00:00",
-      "description": "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder. The post How Did My 2026 SEO (AEO/GEO) Predictions Age? appeared first on Search Engine Journal .",
+      "description": "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder. The post 5 AI Search Predictions For 2026 Revisited – Fewer Clicks Was The Easy One appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -38,10 +122,10 @@
       ]
     },
     {
-      "title": "The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality",
+      "title": "Smart Bidding For Lead Gen – 3 Steps From Maximize Conversions To Target CPA",
       "link": "https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/",
       "date": "2026-12-08T18:00:40+00:00",
-      "description": "Use conversion volume and lag to decide when to switch to Target CPA in Google Ads and which lead stages should guide bidding. The post The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality appeared first on Search Engine Journal .",
+      "description": "Use conversion volume and lag to decide when to switch to Target CPA in Google Ads and which lead stages should guide bidding. The post Smart Bidding For Lead Gen – 3 Steps From Maximize Conversions To Target CPA appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -98,10 +182,10 @@
       ]
     },
     {
-      "title": "What Still Works For Brand Discovery As AI Changes Search – Tim Soulo On Being ‘Discoverable’ via @sejournal, @lorenbaker",
+      "title": "AI Made Ahrefs’ Engineers Too Productive – Tim Soulo Says The New Problem Is Restraint via @sejournal, @lorenbaker",
       "link": "https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/",
       "date": "2026-12-08T13:00:32+00:00",
-      "description": "Ahrefs CMO Tim Soulo on how search, attention, and word of mouth still drive brand discovery as AI changes how customers look for answers. The post What Still Works For Brand Discovery As AI Changes Search – Tim Soulo On Being &#8216;Discoverable&#8217; appeared first on Search Engine Journal .",
+      "description": "AI lets Ahrefs engineers launch features every day. CMO Tim Soulo talks keeping the product usable, and the three ways customers find you The post AI Made Ahrefs&#8217; Engineers Too Productive – Tim Soulo Says The New Problem Is Restraint appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -173,7 +257,7 @@
       "title": "Google Announces December 2026 Spam Update via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/",
       "date": "2026-12-08T11:28:11+00:00",
-      "description": "Google's December spam update comes with new guidance on why some ranking losses cannot be reversed. The post Google Announces December 2026 Spam Update appeared first on Search Engine Journal .",
+      "description": "Google's December spam update comes with guidance on why some ranking losses cannot be reversed. The post Google Announces December 2026 Spam Update appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -218,18 +302,6 @@
       ]
     },
     {
-      "title": "Google Shares A Notification Over Blocking Googlebot With HTTP 403",
-      "link": "https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html",
-      "date": "2026-12-07T20:05:00+00:00",
-      "description": "John Mueller from Google shared an example notification his team may send a site that is blocking Google, specifically blocking Googlebot with HTTP 403 headers. I believe this would be manually sent but through Google Search Console for some sites that may not know they are blocking Google.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Forget Google Zero, The Real Threat Is Discover Zero",
       "link": "https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/",
       "date": "2026-12-07T20:00:30+00:00",
@@ -254,42 +326,6 @@
       ]
     },
     {
-      "title": "Google Search Console Precision Improvements In Branded Query Classification",
-      "link": "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html",
-      "date": "2026-12-07T17:38:00+00:00",
-      "description": "You may see a decrease in clicks and impressions when filtering to branded queries starting from December 5, 2026, due to \"precision improvements in branded query classification\" that Google made to the Search Console performance reports. This would appear starting on December 5, 2026, Google posted over here.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Bing Search Hanukkah Dreidel Game",
-      "link": "https://www.seroundtable.com/bing-hanukkah-dreidel-game-42702.html",
-      "date": "2026-12-07T16:20:00+00:00",
-      "description": "If you search for Hanukkah on Bing, you will get this fun interactive dreidel game that you can spin. Google has its Menorah for the holiday and you can always ask Google to spin a dreidel but now Bing has it if you just search for Hanukkah.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Report: $130 Billion Public Company Dropped Out Of Google Search Over Tech Issue?",
-      "link": "https://www.seroundtable.com/billion-dollar-google-penalty-42701.html",
-      "date": "2026-12-07T15:52:00+00:00",
-      "description": "The SEO community is buzzing about a $130 billion company named Fortinet that has reportedly been hit by a Google Search penalty, a manual action, and has seen its homepage delisted from Google Search and its overall search ranking decline, along with huge traffic losses.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Before You Finalize Your 2027 Search Plan, Join Us [Free Event]",
       "link": "https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/",
       "date": "2026-12-07T15:41:51+00:00",
@@ -302,10 +338,10 @@
       ]
     },
     {
-      "title": "39% Losing Search Query Data, 45% Gaining, IAB Finds – What PPC Teams Can Fix Now via @sejournal, @gregjarboe",
+      "title": "Google Ads Search Terms Are Now An Estimate – 39% Of Advertisers See Less Query Data via @sejournal, @gregjarboe",
       "link": "https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/",
       "date": "2026-12-07T15:00:33+00:00",
-      "description": "Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data. The post 39% Losing Search Query Data, 45% Gaining, IAB Finds – What PPC Teams Can Fix Now appeared first on Search Engine Journal .",
+      "description": "Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data. The post Google Ads Search Terms Are Now An Estimate – 39% Of Advertisers See Less Query Data appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -314,22 +350,10 @@
       ]
     },
     {
-      "title": "Daily Search Forum Recap: December 7, 2026",
-      "link": "https://www.seroundtable.com/recap-12-07-2026-42698.html",
-      "date": "2026-12-07T15:00:00+00:00",
-      "description": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google Discover is now combating AI slop with alignment with search signals...",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "The Week After Christmas Splits Retailers – When To Cut Or Keep Search Spend",
+      "title": "Many Brands Cut Google Ads After Christmas – One Retailer’s Sales Rose 37%",
       "link": "https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/",
       "date": "2026-12-07T13:00:26+00:00",
-      "description": "Should you cut or keep search spend after Christmas? Store data from four ecommerce brands shows what separates them, and how to set budgets. The post The Week After Christmas Splits Retailers – When To Cut Or Keep Search Spend appeared first on Search Engine Journal .",
+      "description": "Should you cut or keep search spend after Christmas? Store data from four ecommerce brands shows what separates them, and how to set budgets. The post Many Brands Cut Google Ads After Christmas – One Retailer&#8217;s Sales Rose 37% appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -390,30 +414,6 @@
       "link": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
       "date": "2026-12-06T21:33:11+00:00",
       "description": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding. The post Google Clarifies How Low-Volume B2B Accounts Should Set Smart Bidding Goals appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
-      "date": "2026-12-05T13:00:00+00:00",
-      "description": "Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week. The post Google Reveals AI Click Data &#038; How It Picks Sources – SEO Pulse appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
-      "link": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
-      "date": "2026-12-04T20:00:06+00:00",
-      "description": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage. The post Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
