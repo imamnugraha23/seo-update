@@ -1,6 +1,114 @@
 {
-  "updatedAt": "2026-12-09T12:47:19.319625+00:00",
+  "updatedAt": "2026-12-10T04:09:38.916923+00:00",
   "items": [
+    {
+      "title": "November Core Update Hit Scaled And Commodity Content – Patterns From 30+ Sites via @sejournal, @marie_haynes",
+      "link": "https://www.searchenginejournal.com/november-core-update-hit-scaled-and-commodity-content-patterns-from-30-sites/600622/",
+      "date": "2026-12-09T20:00:30+00:00",
+      "description": "Could a competitor swap their logo onto your page without anyone noticing? After the November core update, that's the content losing traffic. The post November Core Update Hit Scaled And Commodity Content – Patterns From 30+ Sites appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Why Does AI Recommend Different Brands In Different Languages?",
+      "link": "https://www.searchenginejournal.com/why-does-ai-recommend-different-brands-in-different-languages/596879/",
+      "date": "2026-12-09T18:00:56+00:00",
+      "description": "Follow-up tests in five languages show Claude weighs criteria like price differently depending on the language, which changes the brands it recommends and how confidently. The post Why Does AI Recommend Different Brands In Different Languages? appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI via @sejournal, @billhunt",
+      "link": "https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/",
+      "date": "2026-12-09T15:00:40+00:00",
+      "description": "Decide which bots to block, limit, or welcome so you can control crawl costs and keep your content visible in AI answers. The post The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Daily Search Forum Recap: December 9, 2026",
+      "link": "https://www.seroundtable.com/recap-12-09-2026-42725.html",
+      "date": "2026-12-09T15:00:00+00:00",
+      "description": "Here is a recap of what happened in the search forums today...",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Adds API For Search Console AI Performance Data & Platform Properties",
+      "link": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html",
+      "date": "2026-12-09T14:05:00+00:00",
+      "description": "Google announced it has now given us API access to both the AI performance data and platform properties within Google Search Console. Google wrote, \"Today, we're bringing generative AI performance data and platform properties to the Search Console API.\"",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "30 AI Prompt Ideas & Examples For PPC (Updated November 2026) via @sejournal, @theshelleywalsh",
+      "link": "https://www.searchenginejournal.com/30-ai-prompt-ideas-examples-for-ppc-updated-november-2026/595065/",
+      "date": "2026-12-09T13:00:28+00:00",
+      "description": "Explore 30 PPC prompts, including practical checks for recent bidding changes, AI Max traffic, generated ads, landing pages, and lead quality. The post 30 AI Prompt Ideas &#038; Examples For PPC (Updated November 2026) appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "OpenAI ChatGPT Hero Ad Units Still Rolling Out",
+      "link": "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html",
+      "date": "2026-12-09T12:51:00+00:00",
+      "description": "OpenAI updated its help documentation to note that the ChatGPT hero ad unit is not fully rolled out yet. OpenAI wrote, \"Hero image ads (16:9) are still rolling out in Ads Manager and may not yet be available for your account.\"",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google December 2026 Spam Update Has Finished Rolling Out",
+      "link": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
+      "date": "2026-12-09T12:45:00+00:00",
+      "description": "The Google December 2026 spam update is now done rolling out. It started on Tuesday, December 8, 2026 at around 3:00 am ET and completed on December 9, 2026 at 7:43 am ET. This update took only one day to roll out and I suspect we will see the December 2026 core update will start soon.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google AI Mode Broken-Hyphen Article Card Bug Drops The Citations Title Link",
+      "link": "https://www.seroundtable.com/google-ai-mode-broken-hyphen-article-card-bug-42690.html",
+      "date": "2026-12-09T12:41:00+00:00",
+      "description": "Google AI Mode appears to have a bug with article/citation cards for some title elements that have a hyphen in the name. The article headline/title gets cut off after before the hyphen, so you don't see the full article title/headline. I can replicate this bug with some examples, but in other examples, it seems to work fine.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Google Published New Research On Blocking GEO AI SEO Spam via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/google-search-inject/600766/",
@@ -86,6 +194,18 @@
       ]
     },
     {
+      "title": "Generative AI performance data and platform properties in the Search Console API",
+      "link": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+      "date": "2026-12-09T00:00:00+00:00",
+      "description": "Today, we&#39;re bringing generative AI performance data and platform properties to the Search Console API. Following last week&#39;s Search Console reporting updates, this release brings two of the most requested capabilities from the Search ecosystem into the API so developers, SEOs, and creators can work with this data programmatically.",
+      "source": "Google Search Central",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
       "title": "Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
       "date": "2026-12-08T23:05:08+00:00",
@@ -134,10 +254,10 @@
       ]
     },
     {
-      "title": "Google Ads Is Getting Nano Banana 3, Google’s New Image Model via @sejournal, @MattGSouthern",
+      "title": "Google’s Nano Banana 3 Is Built To Edit One Object At A Time via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/",
       "date": "2026-12-08T17:00:22+00:00",
-      "description": "Google says Nano Banana 3 can edit one object or line of text at a time. It's rolling out across products, including Google Ads. The post Google Ads Is Getting Nano Banana 3, Google&#8217;s New Image Model appeared first on Search Engine Journal .",
+      "description": "Google says Nano Banana 3 can edit one object or line of text at a time. It's rolling out across products, including Google Ads. The post Google&#8217;s Nano Banana 3 Is Built To Edit One Object At A Time appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -218,42 +338,6 @@
       ]
     },
     {
-      "title": "Google AI Mode Gets Recipe Carousels For Unbranded Queries",
-      "link": "https://www.seroundtable.com/google-ai-mode-recipe-carousels-unbranded-queries-42694.html",
-      "date": "2026-12-08T12:31:00+00:00",
-      "description": "Google is now showing the recipe carousel cards in the AI Mode results for unbranded queries. Supposedly, Google would only show recipe carousels for branded queries, but not for generic queries like [butter sandwich recipe].",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google News GAI Features: Story Previews, Audio Briefings & Multimedia",
-      "link": "https://www.seroundtable.com/google-news-gai-features-42691.html",
-      "date": "2026-12-08T12:21:00+00:00",
-      "description": "Google posted a new help document in the Google Publisher Center named About Google News GAI features and publisher partnerships. This document talks about how Google News licenses content that \"powers Google News GAI features.\" These features include story previews, audio briefings and multimedia article cards - some features we've covered here before.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Ads Suggested Reporting Columns",
-      "link": "https://www.seroundtable.com/google-ads-suggested-columns-42693.html",
-      "date": "2026-12-08T12:11:00+00:00",
-      "description": "Google Ads is now testing showing \"suggested\" columns within reporting on the Account, Campaign, Ad Group or Ad reporting levels.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Google Announces December 2026 Spam Update via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/",
       "date": "2026-12-08T11:28:11+00:00",
@@ -266,18 +350,6 @@
       ]
     },
     {
-      "title": "Google Unleashed The December 2026 Spam Update",
-      "link": "https://www.seroundtable.com/google-december-2026-spam-update-42709.html",
-      "date": "2026-12-08T10:50:00+00:00",
-      "description": "Google announced the December 2026 spam update and said it could take up to a week to roll out (though Google posted two weeks on LinkedIn). This is a global update and impacts all languages. This only impacts sites that spam, but any update may cause collateral damage.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Google Ads To Pause Shopping Ads In Italy On December 16 via @sejournal, @brookeosmundson",
       "link": "https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/",
       "date": "2026-12-07T20:58:04+00:00",
@@ -287,18 +359,6 @@
         "SEO",
         "AI Search",
         "Ads"
-      ]
-    },
-    {
-      "title": "Unified Pricing View In Google Merchant Center",
-      "link": "https://www.seroundtable.com/google-merchant-center-unified-pricing-view-42706.html",
-      "date": "2026-12-07T20:22:00+00:00",
-      "description": "Google Merchant Center is rolling out a new Unified Pricing View that shows you a centralized dashboard pricing strategy across Google. Google said this allows \"you to evaluate your overall pricing impact at a glance without having to switch between multiple reports.\"",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -366,54 +426,6 @@
       "link": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
       "date": "2026-12-07T11:00:27+00:00",
       "description": "A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources. The post Your Site-Wide AI CTR May Understate How Content Pages Do appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Three GEO Edits Did Little For AI Citations In Researchers’ Tests via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/",
-      "date": "2026-12-07T09:30:03+00:00",
-      "description": "Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more. The post Three GEO Edits Did Little For AI Citations In Researchers&#8217; Tests appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google Is Gradually Sunsetting Classic Explore In Google Trends via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-trends-retiring-classic-explore/600392/",
-      "date": "2026-12-07T08:00:00+00:00",
-      "description": "Google says it's gradually sunsetting classic Explore in Google Trends. The new page adds associated topics alongside quick comparisons and interactive maps. The post Google Is Gradually Sunsetting Classic Explore In Google Trends appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Your Site-Wide AI CTR May Understate How Content Pages Do via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/",
-      "date": "2026-12-07T06:30:48+00:00",
-      "description": "AI CTR trailed regular results site-wide but beat them on the same pages for every page type but homepages. The post Your Site-Wide AI CTR May Understate How Content Pages Do appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google Clarifies How Low-Volume B2B Accounts Should Set Smart Bidding Goals via @sejournal, @brookeosmundson",
-      "link": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
-      "date": "2026-12-06T21:33:11+00:00",
-      "description": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding. The post Google Clarifies How Low-Volume B2B Accounts Should Set Smart Bidding Goals appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -522,18 +534,6 @@
       "link": "https://developers.google.com/search/blog/2026/09/scl-dd-europe-2026-community-speakers",
       "date": "2026-09-16T00:00:00+00:00",
       "description": "It&#39;s happening! We are absolutely pumped that we&#39;re just about two weeks away from Search Central Live Deep Dive Europe 2026! From September 30 to October 2, 2026, the Google Search Central team is heading to the gorgeous city of Barcelona, Spain for three days of deep technical exploration, networking, and collaboration.",
-      "source": "Google Search Central",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Search Central Live India 2026: Bengaluru, We're Coming (For Real This Time)",
-      "link": "https://developers.google.com/search/blog/2026/09/search-central-live-india-2026",
-      "date": "2026-09-14T00:00:00+00:00",
-      "description": "Remember back in March when we told our Indian community to &quot;sit tight&quot; while we figured out the APAC event calendar? Hopefully, you didn&#39;t take that too literally, because sitting tight for six months is probably not great for your back. In any case, you can finally stand up and stretch: Search Central Live is officially returning to India in 2026, specifically to Bengaluru!",
       "source": "Google Search Central",
       "tags": [
         "Google",
