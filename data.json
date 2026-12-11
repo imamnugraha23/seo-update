@@ -1,11 +1,83 @@
 {
-  "updatedAt": "2026-12-10T19:43:11.704686+00:00",
+  "updatedAt": "2026-12-11T09:52:23.620985+00:00",
   "items": [
     {
-      "title": "Google Lets Gemini In Chrome Apply Saved Skills On Its Own via @sejournal, @MattGSouthern",
+      "title": "Google Puts AI Overview & AI Mode Clicks In GA4 & Search Console API via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
+      "date": "2026-12-11T08:00:31+00:00",
+      "description": "A new Analytics report and an API update bring AI Overviews and AI Mode clicks, impressions and CTR into reporting outside Search Console. The post Google Puts AI Overview &#038; AI Mode Clicks In GA4 &#038; Search Console API appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
+      "date": "2026-12-11T06:30:40+00:00",
+      "description": "An online retailer's CEO says organic search traffic still grew last quarter as AI-referred traffic rose quickly from a small base. The post SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google’s Rater Guidelines Add Guidance On Old Pages & Fake Dates via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118/",
+      "date": "2026-12-11T05:05:47+00:00",
+      "description": "Updated Google search rater guidelines add a section on outdated content, covering fake dates and when old pages can still earn high ratings. The post Google&#8217;s Rater Guidelines Add Guidance On Old Pages &#038; Fake Dates appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "ChatGPT Ads: Share Business Agent Links, New Business Agent Ad Layouts & Product Feeds Updates",
+      "link": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
+      "date": "2026-12-10T23:54:00+00:00",
+      "description": "OpenAI just sent out news via email about a batch of new updates for ChatGPT Ads including the ability to share links to your Business Agents, an updated layout for ads with a Business Agents, a way to use Ads Manager plugin to setup your product feeds and a reminder that Max Bid and Max CPC are retiring.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Analytics Now Has Search Console Generative AI Metrics",
+      "link": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
+      "date": "2026-12-10T20:10:00+00:00",
+      "description": "Google announced that the Search Console Generative AI metrics in the performance reports are now available within Google Analytics. \"You can now see how your website performs in generative AI features in Google Search (AI Overviews and AI Mode), directly in Google Analytics,\" Google wrote.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "11 Common Robots.txt Issues And How To Fix Them via @sejournal, @TaylorDanRW",
+      "link": "https://www.searchenginejournal.com/11-common-robots-txt-issues-and-how-to-fix-them/598188/",
+      "date": "2026-12-10T20:00:09+00:00",
+      "description": "The right robots.txt rules keep your pages crawlable by Googlebot and let you block AI training bots while staying visible in AI search. The post 11 Common Robots.txt Issues And How To Fix Them appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Gemini In Chrome Skills Add Reference Files And Automatic Use via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/600939/",
       "date": "2026-12-10T18:00:19+00:00",
-      "description": "Google is rolling out skills updates in Gemini in Chrome that add reference files, chat-built skills and automatic use when a skill fits the task. The post Google Lets Gemini In Chrome Apply Saved Skills On Its Own appeared first on Search Engine Journal .",
+      "description": "Google is rolling out skills updates in Gemini in Chrome that add reference files, chat-built skills and automatic use when a skill fits the task. The post Gemini In Chrome Skills Add Reference Files And Automatic Use appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -86,10 +158,10 @@
       ]
     },
     {
-      "title": "70% Of U.S. Adults Get News From Search At Least Sometimes: Pew via @sejournal, @MattGSouthern",
+      "title": "News Searchers Want More Of The Story And A Fact Check: Pew via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/70-of-u-s-adults-get-news-from-search-at-least-sometimes-pew/601026/",
       "date": "2026-12-10T14:55:00+00:00",
-      "description": "Many Americans say they use search to follow up on news stories, and that links bring them news more often than AI summaries. The post 70% Of U.S. Adults Get News From Search At Least Sometimes: Pew appeared first on Search Engine Journal .",
+      "description": "Many Americans say they use search to follow up on news stories, and that links bring them news more often than AI summaries. The post News Searchers Want More Of The Story And A Fact Check: Pew appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -122,10 +194,10 @@
       ]
     },
     {
-      "title": "Google Year In Search 2026 – The Top US & Global Trending Searches via @sejournal, @MattGSouthern",
+      "title": "Google Year In Search 2026 – World Cup Tops U.S. Trending Searches via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-year-in-search-2026/600929/",
       "date": "2026-12-10T13:00:02+00:00",
-      "description": "Google's Year in Search came with year-end figures showing searches getting longer and more personal. Here's what Google reported and what the lists measure. The post Google Year In Search 2026 – The Top US &#038; Global Trending Searches appeared first on Search Engine Journal .",
+      "description": "Google's Year in Search came with year-end figures showing searches getting longer and more personal. Here's what Google reported and what the lists measure. The post Google Year In Search 2026 – World Cup Tops U.S. Trending Searches appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -302,18 +374,6 @@
       ]
     },
     {
-      "title": "Google AI Mode Broken-Hyphen Article Card Bug Drops The Citations Title Link",
-      "link": "https://www.seroundtable.com/google-ai-mode-broken-hyphen-article-card-bug-42690.html",
-      "date": "2026-12-09T12:41:00+00:00",
-      "description": "Google AI Mode appears to have a bug with article/citation cards for some title elements that have a hyphen in the name. The article headline/title gets cut off after before the hyphen, so you don't see the full article title/headline. I can replicate this bug with some examples, but in other examples, it seems to work fine.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Google Published New Research On Blocking GEO AI SEO Spam via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/google-search-inject/600766/",
       "date": "2026-12-09T12:33:15+00:00",
@@ -323,18 +383,6 @@
         "SEO",
         "AI Search",
         "Ads"
-      ]
-    },
-    {
-      "title": "Google Shopping Ads With AI Label",
-      "link": "https://www.seroundtable.com/google-shopping-ads-ai-label-42711.html",
-      "date": "2026-12-09T12:31:00+00:00",
-      "description": "We've covered AI labels within Google Ads many times, but here is a version of the AI disclosure label on Google Shopping Ads. This just has a circle with an i next to the AI text as the label in the Shopping Ads carousel in Google Search.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -378,54 +426,6 @@
       "link": "https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/",
       "date": "2026-12-08T20:00:27+00:00",
       "description": "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder. The post 5 AI Search Predictions For 2026 Revisited – Fewer Clicks Was The Easy One appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Smart Bidding For Lead Gen – 3 Steps From Maximize Conversions To Target CPA",
-      "link": "https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/",
-      "date": "2026-12-08T18:00:40+00:00",
-      "description": "Use conversion volume and lag to decide when to switch to Target CPA in Google Ads and which lead stages should guide bidding. The post Smart Bidding For Lead Gen – 3 Steps From Maximize Conversions To Target CPA appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google’s Nano Banana 3 Is Built To Edit One Object At A Time via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/",
-      "date": "2026-12-08T17:00:22+00:00",
-      "description": "Google says Nano Banana 3 can edit one object or line of text at a time. It's rolling out across products, including Google Ads. The post Google&#8217;s Nano Banana 3 Is Built To Edit One Object At A Time appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn’t Guarantee Visibility via @sejournal, @krystal_taing",
-      "link": "https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/",
-      "date": "2026-12-08T15:00:46+00:00",
-      "description": "Small businesses can claim their ChatGPT profiles to manage key details and keep investing in the listings and content that help customers find them. The post ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn&#8217;t Guarantee Visibility appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "AI Made Ahrefs’ Engineers Too Productive – Tim Soulo Says The New Problem Is Restraint via @sejournal, @lorenbaker",
-      "link": "https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/",
-      "date": "2026-12-08T13:00:32+00:00",
-      "description": "AI lets Ahrefs engineers launch features every day. CMO Tim Soulo talks keeping the product usable, and the three ways customers find you The post AI Made Ahrefs&#8217; Engineers Too Productive – Tim Soulo Says The New Problem Is Restraint appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
