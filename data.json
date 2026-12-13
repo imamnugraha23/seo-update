@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-13T07:58:15.062765+00:00",
+  "updatedAt": "2026-12-13T23:48:54.264389+00:00",
   "items": [
+    {
+      "title": "Google Drops Its Seasonal Holidays Doodle",
+      "link": "https://www.seroundtable.com/google-removes-seasonal-holidays-doodle-42750.html",
+      "date": "2026-12-13T13:17:00+00:00",
+      "description": "Google has removed the Seasonal Holidays Doodle it posted for 2026 earlier this month. It is gone for some reason. Normally, this Seasonal Holidays Doodle lasts for the whole month of December, but for some reason Google pulled it down.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Google’s Year In Search, A Fast Spam Update & AI Slop Signals – SEO Pulse via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
@@ -378,18 +390,6 @@
       "link": "https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html",
       "date": "2026-12-10T12:51:00+00:00",
       "description": "Google Ads has fixed an ongoing bug with its Google forwarding numbers (GFNs) that was a global issue with the advertising platform for several months. This bug prevented these calls from appearing in Google Ads call reporting, and conversions from these calls were not reported or used in the ad ranking algorithm.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google AI Mode Tests URLs On Sponsored Results",
-      "link": "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html",
-      "date": "2026-12-10T12:41:00+00:00",
-      "description": "Google is testing showing URLs in the sponsored results ad snippets within AI Mode. I was able to see the same sponsored ad with and without a URL under the title link or headline of the sponsored result in Google AI Mode.",
       "source": "Search Engine Roundtable",
       "tags": [
         "Google",
