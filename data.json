@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-13T23:48:54.264389+00:00",
+  "updatedAt": "2026-12-14T14:08:23.982412+00:00",
   "items": [
+    {
+      "title": "The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants via @sejournal, @andrealpar",
+      "link": "https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/",
+      "date": "2026-12-14T13:00:14+00:00",
+      "description": "AI clicks can hide in GA4 Direct, as a controlled test of ChatGPT, Claude, Gemini, Copilot and Codex across web, desktop and iPhone apps shows. The post The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google's John Mueller On What's Not Genuinely Useful Programmatic Content",
+      "link": "https://www.seroundtable.com/google-programmatic-content-42749.html",
+      "date": "2026-12-14T12:51:00+00:00",
+      "description": "Google's John Mueller posted about what is not \"genuinely useful programmatic content\" in a comment deep inside LinkedIn. He gave an example of what isn't useful programmatic content. He said, \"taking 3 public web databases instead of 2, and adding an LLM interpretation on top of every page.\"",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google UGC Fresh Data Program: Creator Profiles & Adds Peer-to-Peer Q&A",
+      "link": "https://www.seroundtable.com/google-ugc-fresh-data-program-updated-42752.html",
+      "date": "2026-12-14T12:41:00+00:00",
+      "description": "Google updated the eligibility criteria for the UGC Fresh Data Program on forum and Q&A platforms. Google added that public creator profile pages are optional for forum and Q&A platforms and added peer-to-peer Q&A discussions under content focus, and include QAPage with upvoteCount and answerCount under structured data examples, Google wrote.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Ads Manage Call Reporting Help Doc Updated",
+      "link": "https://www.seroundtable.com/google-ads-manage-call-reporting-updated-42751.html",
+      "date": "2026-12-14T12:31:00+00:00",
+      "description": "Google Ads has updated its help documentation for manage call reporting for your campaigns shortly after I posted about the Google forwarding numbers (GFNs) issues. The update clarified bidding strategy guidance and Google forwarding number behavior.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Hidden Google AI Overview Link Parameter Code Elements?",
+      "link": "https://www.seroundtable.com/google-ai-overview-link-parameters-42753.html",
+      "date": "2026-12-14T12:21:00+00:00",
+      "description": "One savvy SEO spotted an AI Overview that included parameters or code elements that should normally be hidden as part of the AI-generated answer. It showed three elements including (multiple_users), (single_user), and (should_be_linked: True).",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google AI Mode Can Read Aloud AI-Answers With Speaker Icon",
+      "link": "https://www.seroundtable.com/google-ai-mode-speaker-icon-42737.html",
+      "date": "2026-12-14T12:11:00+00:00",
+      "description": "Just like with Google AI Overviews and in so many other Google Search features, Google is also testing adding a speaker / play icon to the Google AI Mode results. When you click it, Google will read aloud the AI Mode AI-generated response to you, so you don't have to use your eyes to read it yourself.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google & Bing New Years Fireworks & Party Poppers",
+      "link": "https://www.seroundtable.com/google-and-bing-new-years-42746.html",
+      "date": "2026-12-14T12:05:00+00:00",
+      "description": "We are still a couple of weeks away from 2027, the New Year, but if you search for New Year's on Google or Bing, you will see their respective easter eggs. Google has a party pooper with sound and Bing has fireworks without sound.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "WooCommerce Vulnerability May Lead To Cross-Site Scripting Exploit via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/",
+      "date": "2026-12-14T10:17:50+00:00",
+      "description": "WooCommerce's latest security update addresses vulnerabilities with potentially serious consequences for online retailers. The post WooCommerce Vulnerability May Lead To Cross-Site Scripting Exploit appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
     {
       "title": "Google Drops Its Seasonal Holidays Doodle",
       "link": "https://www.seroundtable.com/google-removes-seasonal-holidays-doodle-42750.html",
@@ -218,30 +314,6 @@
       ]
     },
     {
-      "title": "ChatGPT Ads: Share Business Agent Links, New Business Agent Ad Layouts & Product Feeds Updates",
-      "link": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
-      "date": "2026-12-10T23:54:00+00:00",
-      "description": "OpenAI just sent out news via email about a batch of new updates for ChatGPT Ads including the ability to share links to your Business Agents, an updated layout for ads with a Business Agents, a way to use Ads Manager plugin to setup your product feeds and a reminder that Max Bid and Max CPC are retiring.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Analytics Now Has Search Console Generative AI Metrics",
-      "link": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
-      "date": "2026-12-10T20:10:00+00:00",
-      "description": "Google announced that the Search Console Generative AI metrics in the performance reports are now available within Google Analytics. \"You can now see how your website performs in generative AI features in Google Search (AI Overviews and AI Mode), directly in Google Analytics,\" Google wrote.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "11 Common Robots.txt Issues And How To Fix Them via @sejournal, @TaylorDanRW",
       "link": "https://www.searchenginejournal.com/11-common-robots-txt-issues-and-how-to-fix-them/598188/",
       "date": "2026-12-10T20:00:09+00:00",
@@ -266,18 +338,6 @@
       ]
     },
     {
-      "title": "Google Ads API Version 26.3 Now Out Available",
-      "link": "https://www.seroundtable.com/google-ads-api-version-262-42739.html",
-      "date": "2026-12-10T17:16:00+00:00",
-      "description": "Google Ads has just released a minor update to its Google Ads API - version 26.3. This update includes changes to Multi-party approval documentation, the Multi-party approval documentation update, Lift measurement statistical outcome metrics, the Partner Match user list view report, and expanded metric and segment compatibility for hotel booking itinerary and vertical ads segments.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Can Lead Gen Brands Use Value-Based Bidding Without A Sale Value? – Ask A PPC via @sejournal, @navahf",
       "link": "https://www.searchenginejournal.com/ask-a-ppc-how-do-you-make-value-based-bidding-work-for-lead-gen/599397/",
       "date": "2026-12-10T17:00:42+00:00",
@@ -287,18 +347,6 @@
         "SEO",
         "AI Search",
         "Ads"
-      ]
-    },
-    {
-      "title": "Google Search Quality Raters Guidelines Updated After Almost 15 Months",
-      "link": "https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html",
-      "date": "2026-12-10T17:00:00+00:00",
-      "description": "Google has updated the Search Quality Raters guidelines PDF document, the first update in almost 15 months. Google told me the update is a \"minor update\" that adds seven new pages to the document. \"This is a minor update to our rater guidelines providing clarifications on query interpretations and additional guidance for multipart queries,\" Google said. Google added, \"This update makes no change to our rating guidance.\"",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -323,18 +371,6 @@
         "SEO",
         "AI Search",
         "Ads"
-      ]
-    },
-    {
-      "title": "Daily Search Forum Recap: December 10, 2026",
-      "link": "https://www.seroundtable.com/recap-12-10-2026-42732.html",
-      "date": "2026-12-10T15:00:00+00:00",
-      "description": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Yes...",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -378,42 +414,6 @@
       "link": "https://www.searchenginejournal.com/google-year-in-search-2026/600929/",
       "date": "2026-12-10T13:00:02+00:00",
       "description": "Google's Year in Search came with year-end figures showing searches getting longer and more personal. Here's what Google reported and what the lists measure. The post Google Year In Search 2026 – World Cup Tops U.S. Trending Searches appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google Ads Fixed Ongoing Call Forwarding Bug Impacting Reporting",
-      "link": "https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html",
-      "date": "2026-12-10T12:51:00+00:00",
-      "description": "Google Ads has fixed an ongoing bug with its Google forwarding numbers (GFNs) that was a global issue with the advertising platform for several months. This bug prevented these calls from appearing in Google Ads call reporting, and conversions from these calls were not reported or used in the ad ranking algorithm.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "November Core Update Hit Scaled And Commodity Content – Patterns From 30+ Sites via @sejournal, @marie_haynes",
-      "link": "https://www.searchenginejournal.com/november-core-update-hit-scaled-and-commodity-content-patterns-from-30-sites/600622/",
-      "date": "2026-12-09T20:00:30+00:00",
-      "description": "Could a competitor swap their logo onto your page without anyone noticing? After the November core update, that's the content losing traffic. The post November Core Update Hit Scaled And Commodity Content – Patterns From 30+ Sites appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Why Does AI Recommend Different Brands In Different Languages?",
-      "link": "https://www.searchenginejournal.com/why-does-ai-recommend-different-brands-in-different-languages/596879/",
-      "date": "2026-12-09T18:00:56+00:00",
-      "description": "Follow-up tests in five languages show Claude weighs criteria like price differently depending on the language, which changes the brands it recommends and how confidently. The post Why Does AI Recommend Different Brands In Different Languages? appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
