@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-16T16:01:53.425296+00:00",
+  "updatedAt": "2026-12-16T23:03:50.787819+00:00",
   "items": [
+    {
+      "title": "Google Search Now Forcing Login After 30 Results - Breaking More Tools",
+      "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "date": "2026-12-16T20:48:00+00:00",
+      "description": "Google Search now requires users to sign in to their Google accounts to view results beyond page three of the search results. This is affecting SEO tools that track queries beyond page four (30 search results).",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Alchemer Launches Iris, an AI-Native Customer Feedback Platform",
+      "link": "https://www.searchenginejournal.com/alchemer-launches-iris-an-ai-native-customer-experience-platform-spn/601599/",
+      "date": "2026-12-16T20:31:40+00:00",
+      "description": "Alchemer's AI-native platform helps marketing, CX and research teams act on surveys, reviews and listings data. General availability begins in Q1 2027. The post Alchemer Launches Iris, an AI-Native Customer Feedback Platform appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google Ads Accounts Can Be Over-Optimized – 4 Signs Efficiency Is Costing You Growth",
+      "link": "https://www.searchenginejournal.com/google-ads-accounts-can-be-over-optimized-4-signs-efficiency-is-costing-you-growth/598151/",
+      "date": "2026-12-16T20:00:37+00:00",
+      "description": "Spot when tight Google Ads controls stall growth and use a dedicated test budget to reach new customers. The post Google Ads Accounts Can Be Over-Optimized – 4 Signs Efficiency Is Costing You Growth appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Integrated Marketing Starts With One Market Story – Most Teams Skip It",
+      "link": "https://www.searchenginejournal.com/integrated-marketing-starts-with-one-market-story-most-teams-skip-it/597441/",
+      "date": "2026-12-16T18:00:00+00:00",
+      "description": "Connect your marketing channels around a shared story, aligned teams, and CRM data to build buyer journeys that keep moving. The post Integrated Marketing Starts With One Market Story – Most Teams Skip It appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google’s December Core Update Rolling Out. It Started On Dec. 2 via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
+      "date": "2026-12-16T16:53:11+00:00",
+      "description": "Google says its latest core update has been rolling out since early December and may take up to three weeks to finish. The post Google&#8217;s December Core Update Rolling Out. It Started On Dec. 2 appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google December 2026 Core Update Began Rolling Out Two Weeks Ago",
+      "link": "https://www.seroundtable.com/google-december-2026-core-update-42666.html",
+      "date": "2026-12-16T16:40:00+00:00",
+      "description": "Google has officially started rolling out the pre-announced December 2026 core update two weeks ago on December 2, 2026 and didn't tell us. Google previously announced the update on November 24th, the same day it marked the November 2026 core update as complete (which obviously confused people). That said, the last core update of 2026 is now underway and should take about two weeks to complete.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-ai-overviews-linked-product-pages-ahead-of-lists-in-64-searches/601815/",
+      "date": "2026-12-16T16:03:28+00:00",
+      "description": "In one comparison of 64 U.S. software searches, Google's AI Overviews almost stopped linking \"best\" lists that name their publisher's own product. The post Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google’s Quality Rater Guidelines Update Is Not Minor As Claimed – 4 Changes Compared via @sejournal, @marie_haynes",
+      "link": "https://www.searchenginejournal.com/googles-quality-rater-guidelines-update-is-not-minor-as-claimed-4-changes-compared/601673/",
+      "date": "2026-12-16T16:00:30+00:00",
+      "description": "Audit your pages against Google's updated rater guidelines: working functionality, truly current information, honest claims, and answers that cover every part of a complex query. The post Google&#8217;s Quality Rater Guidelines Update Is Not Minor As Claimed – 4 Changes Compared appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
     {
       "title": "Daily Search Forum Recap: December 16, 2026",
       "link": "https://www.seroundtable.com/recap-12-16-2026-42779.html",
@@ -23,6 +119,42 @@
         "Google",
         "SEO",
         "Technical"
+      ]
+    },
+    {
+      "title": "Google Sent A Smaller Share Of Verified Bot Traffic In 2026 via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/",
+      "date": "2026-12-16T14:00:45+00:00",
+      "description": "New year-end bot data shows Google's share of verified bot traffic shrank, while search and AI training crawlers reached similar shares. The post Google Sent A Smaller Share Of Verified Bot Traffic In 2026 appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "AI SEO Tip: Google AI Search Likes Fresh Evergreen Content via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/ai-seo-tip-google-ai-search-likes-fresh-evergreen-content/601771/",
+      "date": "2026-12-16T13:16:20+00:00",
+      "description": "Why evergreen articles can rank in Google's AI Overviews in less than 24 hours. The post AI SEO Tip: Google AI Search Likes Fresh Evergreen Content appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Don’t Turn Off Paid Media On Dec. 26 – A Q5 Playbook For Post-Holiday Sales via @sejournal, @tonyadam",
+      "link": "https://www.searchenginejournal.com/dont-turn-off-paid-media-on-dec-26-a-q5-playbook-for-post-holiday-sales/601300/",
+      "date": "2026-12-16T13:00:16+00:00",
+      "description": "Keep post-Christmas ads running to reach gift card shoppers and avoid spending January getting Google and Meta campaigns back up to speed. The post Don&#8217;t Turn Off Paid Media On Dec. 26 – A Q5 Playbook For Post-Holiday Sales appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
       ]
     },
     {
@@ -98,6 +230,18 @@
       ]
     },
     {
+      "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
+      "date": "2026-12-16T01:40:40+00:00",
+      "description": "ChatGPT's Business Hub guide now says eligible agents can publish automatically. It also documents new routes in for local businesses and site owners. The post ChatGPT Business Hub Guide Says Agents Can Publish Automatically appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
       "title": "Bing Webmaster Tools Rolls Out Temporary AI Preferences",
       "link": "https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html",
       "date": "2026-12-15T20:48:00+00:00",
@@ -107,6 +251,42 @@
         "Google",
         "SEO",
         "Technical"
+      ]
+    },
+    {
+      "title": "Google AI Max Campaigns Using Final URL Expansion Get A Suffix Banner via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/",
+      "date": "2026-12-15T19:14:43+00:00",
+      "description": "New AI Max workflow updates include campaign filters and a banner recommending the Final URL suffix when Final URL expansion is on. The post Google AI Max Campaigns Using Final URL Expansion Get A Suffix Banner appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google Merchant Center Image Fixes Turn On Jan. 14 via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/",
+      "date": "2026-12-15T18:20:04+00:00",
+      "description": "Merchant Center will try to fix small product images in accounts notified by email. Here's what it does and what's left. The post Google Merchant Center Image Fixes Turn On Jan. 14 appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Cloudflare Will Tell AI Services Which Pages You Have – On By Default From Jan. 15 via @sejournal, @slobodanmanic",
+      "link": "https://www.searchenginejournal.com/cloudflare-will-tell-ai-services-which-pages-you-have-on-by-default-from-jan-15/600864/",
+      "date": "2026-12-15T18:00:35+00:00",
+      "description": "A page few websites link to is a page AI crawlers rarely reach. Cloudflare's new default setting tells AI services it exists. The post Cloudflare Will Tell AI Services Which Pages You Have – On By Default From Jan. 15 appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
       ]
     },
     {
@@ -134,6 +314,18 @@
       ]
     },
     {
+      "title": "Google Search Profiles Go Worldwide – How To Claim Yours & Track Social Posts In Search Console via @sejournal, @ClaraSoteras",
+      "link": "https://www.searchenginejournal.com/google-search-profiles-go-worldwide-claim-yours-track-social-content-in-search-console/597449/",
+      "date": "2026-12-15T15:00:59+00:00",
+      "description": "See which social posts draw traffic from Google and use Search Console data to guide your next videos, captions, and topics. The post Google Search Profiles Go Worldwide – How To Claim Yours &amp; Track Social Posts In Search Console appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
       "title": "Daily Search Forum Recap: December 15, 2026",
       "link": "https://www.seroundtable.com/recap-12-15-2026-42763.html",
       "date": "2026-12-15T15:00:00+00:00",
@@ -143,6 +335,18 @@
         "Google",
         "SEO",
         "Technical"
+      ]
+    },
+    {
+      "title": "Who Owns AI Search And How To Rethink Marketing Roles via @sejournal, @hethr_campbell",
+      "link": "https://www.searchenginejournal.com/who-owns-ai-search-and-how-to-rethink-marketing-budgets/597922/",
+      "date": "2026-12-15T13:00:25+00:00",
+      "description": "Nobody on most marketing teams owns AI search visibility. Jason Shafton explains how to fix that without adding headcount or abandoning SEO. The post Who Owns AI Search And How To Rethink Marketing Roles appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
       ]
     },
     {
@@ -158,27 +362,63 @@
       ]
     },
     {
-      "title": "Google Updates Connect Merchant Center Documentation",
-      "link": "https://www.seroundtable.com/google-updates-connect-merchant-center-42758.html",
-      "date": "2026-12-15T12:41:00+00:00",
-      "description": "Google made some really large updates to the Connect Merchant Center to a third-party app help documentation. Previously, it was called Link Merchant Center and third-party application, and it changed from a relatively simple guide to linking third-party applications to a more comprehensive guide covering connecting, managing, troubleshooting, and removing third-party integrations.",
-      "source": "Search Engine Roundtable",
+      "title": "Google Updates Rater Guidelines With New Multi-Part Query Framework via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/google-updates-rater-guidelines-with-new-multi-part-query-framework/601642/",
+      "date": "2026-12-15T12:05:38+00:00",
+      "description": "Google's updated rater guidelines introduces a new framework for understanding search queries and evaluating relevance. The post Google Updates Rater Guidelines With New Multi-Part Query Framework appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
       "tags": [
-        "Google",
         "SEO",
-        "Technical"
+        "AI Search",
+        "Ads"
       ]
     },
     {
-      "title": "Similarweb: Search Engine Visits Stable With Average Page Views Up 5%",
-      "link": "https://www.seroundtable.com/search-usage-report-42757.html",
-      "date": "2026-12-15T12:31:00+00:00",
-      "description": "Global search engine audiences have remained relatively stable over the past three years, while the average number of pages viewed per visit has increased by 5%, according to Similarweb. Meanwhile, we are now up to 65% of searches not leading to an external click outside of the search results page.",
-      "source": "Search Engine Roundtable",
+      "title": "AI Assistants Told Shoppers To Wait For 40% Off, Lovesac Says via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/",
+      "date": "2026-12-15T00:24:26+00:00",
+      "description": "A retailer says AI assistants told shoppers to wait for a sale, and a site revision partly for AI search came as online sales fell. The post AI Assistants Told Shoppers To Wait For 40% Off, Lovesac Says appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
       "tags": [
-        "Google",
         "SEO",
-        "Technical"
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "State Of Agentic AEO For 2027: What’s Scaling & What’s Stalling via @sejournal, @hethr_campbell",
+      "link": "https://www.searchenginejournal.com/state-of-agentic-aeo-for-2027-whats-scaling-whats-stalling-recap/600026/",
+      "date": "2026-12-14T21:43:42+00:00",
+      "description": "A weekly search report can save time without showing who made a buyer’s shortlist. Conductor’s Shannon Vize & AJ Kieffer explained which signals filled gaps. The post State Of Agentic AEO For 2027: What&#8217;s Scaling &#038; What&#8217;s Stalling appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google AI Mode Got 2027 Ad Forecasts Mostly Right – It Missed A 6.8% To 15% Spread via @sejournal, @gregjarboe",
+      "link": "https://www.searchenginejournal.com/google-ai-mode-got-2027-ad-forecasts-mostly-right/601049/",
+      "date": "2026-12-14T20:00:37+00:00",
+      "description": "Google AI Mode misses context in the ad forecasts that can change how much of your 2027 PPC budget you put toward testing AI search. The post Google AI Mode Got 2027 Ad Forecasts Mostly Right – It Missed A 6.8% To 15% Spread appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "4 In 5 Sites On Vibe-Coding Platforms Miss Core Web Vitals via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/vibe-coding-platforms-core-web-vitals/601593/",
+      "date": "2026-12-14T19:06:27+00:00",
+      "description": "Vibe-coding platform sites passed Core Web Vitals far less often than similarly popular sites in Android field data. The post 4 In 5 Sites On Vibe-Coding Platforms Miss Core Web Vitals appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
       ]
     },
     {
@@ -305,9 +545,8 @@
   "sources": [
     {
       "name": "Search Engine Journal",
-      "ok": false,
-      "count": 0,
-      "error": "The read operation timed out"
+      "ok": true,
+      "count": 20
     },
     {
       "name": "Google Search Central",
