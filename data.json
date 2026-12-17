@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-17T10:01:26.728926+00:00",
+  "updatedAt": "2026-12-17T16:36:26.211906+00:00",
   "items": [
+    {
+      "title": "Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t via @sejournal, @DuaneForrester",
+      "link": "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/",
+      "date": "2026-12-17T16:00:56+00:00",
+      "description": "Google now counts three of five steps between an AI answer and revenue. Here is where Search Console's AI click data stops. The post Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Daily Search Forum Recap: December 17, 2026",
+      "link": "https://www.seroundtable.com/recap-12-17-2026-42787.html",
+      "date": "2026-12-17T15:00:00+00:00",
+      "description": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web...",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/",
+      "date": "2026-12-17T13:00:13+00:00",
+      "description": "SEJ panelists sort this year's AI search changes into what to keep and drop next year, from tracking and ads to agents and brand pages. The post What To Keep &#038; Drop In AI Search For 2027 – Google, ChatGPT &#038; Agents appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google To Publishers Losing Google Discover Traffic: Adapt...",
+      "link": "https://www.seroundtable.com/google-to-publishers-adapt-42782.html",
+      "date": "2026-12-17T12:51:00+00:00",
+      "description": "Vikram Dhillon, a Manager, Trust and Safety, Search Discover at Google, told publishers who are losing traffic from Google Discover that they need to adapt. Google is adapting to what users are expecting with these new experiences and, I guess, so should publishers.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google To Pay $1 Billion & Will Allow Schools To Opt Out Of AI Search",
+      "link": "https://www.seroundtable.com/google-ai-search-schools-42785.html",
+      "date": "2026-12-17T12:41:00+00:00",
+      "description": "Several weeks ago, Google announced it would turn off Google Search for K-12 schools unless administrators turn on AI search features, like AI Mode and AI Overviews. Fast forward, and Google agreed to a $1 billion settlement with the Federal Trade Commission and to give schools a way to turn off AI Search without turning off other Search.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Merchant Center Shipping Advanced Cost Table Increased",
+      "link": "https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html",
+      "date": "2026-12-17T12:31:00+00:00",
+      "description": "Google Merchant Center increased its advanced cost table from 25 rows and 10 columns to 50 rows and 50 columns. You can use an \"Advanced cost table\" to calculate shipping costs based on multiple factors, such as price, weight, destination, and number of items, Google explains.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "New Verified Listings May Take 30 Days To Show Consistently In Google Search",
+      "link": "https://www.seroundtable.com/google-maps-listings-30-days-42780.html",
+      "date": "2026-12-17T12:21:00+00:00",
+      "description": "Google now says it can take up to 30 days for a new or recently verified profile to show up consistently in Google search results. So after you add and verify your business in Google Business Profiles, give it a month to see where it lands within Google Search and Google Maps search results.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google May Not Immediately Delete Your Business Listing After You Remove It",
+      "link": "https://www.seroundtable.com/google-business-profile-removal-42778.html",
+      "date": "2026-12-17T12:11:00+00:00",
+      "description": "Google updated its Google Business Profiles help document on request removal of a Business Profile from Google Search & Maps to say that even after you close or remove your business, Google still may not immediately remove your business from Google Search and Google Maps.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Google Rank Trackers Hit A Sign-In Wall After 30 Results via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/",
@@ -254,30 +350,6 @@
       ]
     },
     {
-      "title": "Google Google Shopping To Allow Users To Download Original Images & Metadata",
-      "link": "https://www.seroundtable.com/google-download-original-images-metadata-42769.html",
-      "date": "2026-12-16T12:11:00+00:00",
-      "description": "Google updated some of its help documentation to say that searchers using Google Shopping may be able to download the original image file for product images shown in Google Shopping, which also includes all the metadata associated or attached to that image.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Analytics Search Console Generative AI Report Now Live",
-      "link": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html",
-      "date": "2026-12-16T12:08:00+00:00",
-      "description": "Last week we covered how Google Analytics added the Generative AI report from Google Search Console. The report wasn't live, but it started rolling out a few days ago, and now it seems to be live for most, if not all, Google Analytics users.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "OpenAI’s Business Hub Guide Adds Auto-Publish For Business Agents via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
       "date": "2026-12-16T01:40:40+00:00",
@@ -287,18 +359,6 @@
         "SEO",
         "AI Search",
         "Ads"
-      ]
-    },
-    {
-      "title": "Bing Webmaster Tools Rolls Out Temporary AI Preferences",
-      "link": "https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html",
-      "date": "2026-12-15T20:48:00+00:00",
-      "description": "Microsoft Bing is rolling out Temporary AI preferences in Bing Webmaster Tools. This is the first step in the new AI controls that Bing, Google, and others announced back in October. Krishna Madhavan from Microsoft wrote on LinkedIn, \"Today, we're introducing Temporary AI preferences in Bing Webmaster Tools.\"",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -338,30 +398,6 @@
       ]
     },
     {
-      "title": "Google Ads Rolls Out Four AI Max Updates This Week",
-      "link": "https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html",
-      "date": "2026-12-15T17:35:00+00:00",
-      "description": "Ginny Marvin, the Google Ads Liaison, announced four new AI Max features aimed to \"make managing AI Max campaigns easier.\" These are rolling out this week and they include:",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Insights For Google Search Profiles Now Live Globally",
-      "link": "https://www.seroundtable.com/insights-for-google-search-profiles-42772.html",
-      "date": "2026-12-15T17:25:00+00:00",
-      "description": "Google promised to roll out insights or analytics for your Google Search profiles earlier this month, and today is the day - insights are now live globally for those who have Google Search profiles.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Google Search Profiles Go Worldwide – How To Claim Yours & Track Social Posts In Search Console via @sejournal, @ClaraSoteras",
       "link": "https://www.searchenginejournal.com/google-search-profiles-go-worldwide-claim-yours-track-social-content-in-search-console/597449/",
       "date": "2026-12-15T15:00:59+00:00",
@@ -374,46 +410,10 @@
       ]
     },
     {
-      "title": "Daily Search Forum Recap: December 15, 2026",
-      "link": "https://www.seroundtable.com/recap-12-15-2026-42763.html",
-      "date": "2026-12-15T15:00:00+00:00",
-      "description": "Here is a recap of what happened in the search forums today...",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Who Owns AI Search And How To Rethink Marketing Roles via @sejournal, @hethr_campbell",
       "link": "https://www.searchenginejournal.com/who-owns-ai-search-and-how-to-rethink-marketing-budgets/597922/",
       "date": "2026-12-15T13:00:25+00:00",
       "description": "Nobody on most marketing teams owns AI search visibility. Jason Shafton explains how to fix that without adding headcount or abandoning SEO. The post Who Owns AI Search And How To Rethink Marketing Roles appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google Updates Rater Guidelines With New Multi-Part Query Framework via @sejournal, @martinibuster",
-      "link": "https://www.searchenginejournal.com/google-updates-rater-guidelines-with-new-multi-part-query-framework/601642/",
-      "date": "2026-12-15T12:05:38+00:00",
-      "description": "Google's updated rater guidelines introduces a new framework for understanding search queries and evaluating relevance. The post Google Updates Rater Guidelines With New Multi-Part Query Framework appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "AI Assistants Told Shoppers To Wait For 40% Off, Lovesac Says via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/",
-      "date": "2026-12-15T00:24:26+00:00",
-      "description": "A retailer says AI assistants told shoppers to wait for a sale, and a site revision partly for AI search came as online sales fell. The post AI Assistants Told Shoppers To Wait For 40% Off, Lovesac Says appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
