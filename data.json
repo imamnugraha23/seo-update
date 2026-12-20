@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-20T19:20:09.551686+00:00",
+  "updatedAt": "2026-12-20T22:52:17.844040+00:00",
   "items": [
+    {
+      "title": "Google Confirms: Far Fewer People Click Through To See The Source",
+      "link": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
+      "date": "2026-12-20T19:02:00+00:00",
+      "description": "Google published a blog post on the Google Cloud blog that outright says that \"Far fewer people click through to see the source\" with AI search features and AI search engines. Google even wrote that the \"contract is breaking\" with Google and websites.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
@@ -282,18 +294,6 @@
       "link": "https://www.seroundtable.com/google-to-publishers-adapt-42782.html",
       "date": "2026-12-17T12:51:00+00:00",
       "description": "Vikram Dhillon, a Manager, Trust and Safety, Search Discover at Google, told publishers who are losing traffic from Google Discover that they need to adapt. Google is adapting to what users are expecting with these new experiences and, I guess, so should publishers.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google To Pay $1 Billion & Will Allow Schools To Opt Out Of AI Search",
-      "link": "https://www.seroundtable.com/google-ai-search-schools-42785.html",
-      "date": "2026-12-17T12:41:00+00:00",
-      "description": "Several weeks ago, Google announced it would turn off Google Search for K-12 schools unless administrators turn on AI search features, like AI Mode and AI Overviews. Fast forward, and Google agreed to a $1 billion settlement with the Federal Trade Commission and to give schools a way to turn off AI Search without turning off other Search.",
       "source": "Search Engine Roundtable",
       "tags": [
         "Google",
