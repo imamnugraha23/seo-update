@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026-12-21T08:56:17.486254+00:00",
+  "updatedAt": "2026-12-21T18:58:40.234705+00:00",
   "items": [
+    {
+      "title": "WordPress SEO Checklist For 2027 – 14 Steps Before You Launch via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist/",
+      "date": "2026-12-21T18:00:46+00:00",
+      "description": "Learn the WordPress SEO fundamentals that separate high-performing sites from those buried in search results. The post WordPress SEO Checklist For 2027 – 14 Steps Before You Launch appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google Trends Now Works In Ask Advisor",
+      "link": "https://www.seroundtable.com/google-trends-now-in-ask-advisor-42814.html",
+      "date": "2026-12-21T17:25:00+00:00",
+      "description": "Google Trends data can now be used within Google Ask Advisor. Google said, \"Ask Advisor in Google Analytics now integrates Search interest metrics from Google Trends directly into your chat.\"",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Search Santa Tracker Live For Christmas",
+      "link": "https://www.seroundtable.com/google-santa-tracker-christmas-42812.html",
+      "date": "2026-12-21T15:42:00+00:00",
+      "description": "Google has finally rolled out the Santa Tracker feature in Google Search for a search on Christmas. They do this every year now, and it seems to have replaced the AI Mode unique porcelain keepsake feature for Christmas.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Smart Bidding Needs Clean Conversion Data – 6 Checks Before You Switch via @sejournal, @timothyjjensen",
+      "link": "https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982/",
+      "date": "2026-12-21T15:00:35+00:00",
+      "description": "Walk through the conversion setup areas you should check to ensure proper performance of smart bidding in Google Ads The post Smart Bidding Needs Clean Conversion Data – 6 Checks Before You Switch appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Daily Search Forum Recap: December 21, 2026",
+      "link": "https://www.seroundtable.com/recap-12-21-2026-42807.html",
+      "date": "2026-12-21T15:00:00+00:00",
+      "description": "Here is a recap of what happened in the search forums today...",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "20 SEO & AI Search Experts’ Advice For 2027: What To Stop Doing & What To Do Instead via @sejournal, @theshelleywalsh",
+      "link": "https://www.searchenginejournal.com/20-seo-experts-offer-their-advice-for-2027/601797/",
+      "date": "2026-12-21T13:00:03+00:00",
+      "description": "We asked 20 SEO and AI search experts for the one thing to stop doing in 2027. Their answers favor fundamentals, honest measurement, and brand. The post 20 SEO &#038; AI Search Experts&#8217; Advice For 2027: What To Stop Doing &#038; What To Do Instead appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google Posts Confusing Advice On Markdown Files & llms.txt",
+      "link": "https://www.seroundtable.com/google-markdown-files-llms-txt-42805.html",
+      "date": "2026-12-21T12:51:00+00:00",
+      "description": "Google also posted what appears to be contradictory advice around using markdown files and llms.txt for SEO purposes. This is from the same Google Cloud blog post where Google wrote that AI search sends \"far fewer people click through to see the source\" and the \"contract is breaking\" with Google and websites.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Once Again Blames Web Content For Race Based AI Overview Response",
+      "link": "https://www.seroundtable.com/google-racist-ai-overview-42806.html",
+      "date": "2026-12-21T12:41:00+00:00",
+      "description": "In July, Google blamed the web content for a race-based AI Overview response and then pushed out an update to resolve the issue. This weekend, it seems Google did the same, blaming the web for a race-based AI-generated answer in the AI Overviews.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google To Update AI Mode Previous Thread Detection System",
+      "link": "https://www.seroundtable.com/google-ai-mode-previous-threads-42808.html",
+      "date": "2026-12-21T12:31:00+00:00",
+      "description": "Google recently released a change intended to better predict whether a searcher is issuing a new query or resuming a previous thread. Supposedly, this system isn't working properly for all queries, and Google will work to address those types of queries.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Search Console Filters Out Many Spam-Generated 404 Pages",
+      "link": "https://www.seroundtable.com/google-search-console-filters-out-spammy-404-pages-42795.html",
+      "date": "2026-12-21T12:21:00+00:00",
+      "description": "Google's John Mueller confirmed that the 404s listed in Search Console already go through a filter to weed out 404 pages generated by spammy third-party websites. The goal is to help you find real 404 pages, not fake ones that shouldn't be a concern.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Business Profiles: Age-Restricted Businesses Require Storefronts",
+      "link": "https://www.seroundtable.com/google-age-restricted-businesses-require-storefronts-42797.html",
+      "date": "2026-12-21T12:11:00+00:00",
+      "description": "Google updated some of its Google Business Profiles documentation to specify that businesses with age-restricted products or services must have and maintain an eligible storefront to be listed in Google Search and Google Maps.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Commerce Audiences Policy Update - January 18",
+      "link": "https://www.seroundtable.com/commerce-audiences-policy-update-42800.html",
+      "date": "2026-12-21T12:05:00+00:00",
+      "description": "Google is updating its Commerce Audiences policy on January 18, 2027. Google said that ads served on Google properties using commerce audiences must direct users to the commerce partner's domains.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Google Confirms: Far Fewer People Click Through To See The Source",
       "link": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
@@ -14,10 +158,10 @@
       ]
     },
     {
-      "title": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
+      "title": "Google Cloud Recommends A Tactic Mueller Called ‘A Stupid Idea’ via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
       "date": "2026-12-20T13:04:43+00:00",
-      "description": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages. The post Google Cloud Tells Sites To Publish Markdown &#038; llms.txt For AI Bots appeared first on Search Engine Journal .",
+      "description": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages. The post Google Cloud Recommends A Tactic Mueller Called &#8216;A Stupid Idea&#8217; appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -158,90 +302,6 @@
       ]
     },
     {
-      "title": "Google Search Product Details With How To Style Section",
-      "link": "https://www.seroundtable.com/google-search-products-how-to-style-section-42791.html",
-      "date": "2026-12-18T12:51:00+00:00",
-      "description": "Google seems to have added a new \"How to style\" section to the Google Search product detail overlay screens. The How to style box shows up for some searchers when you click on a product result within the Google Search results.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Ads Updates Location Groups & GBP Link Filtering Doc",
-      "link": "https://www.seroundtable.com/google-ads-updates-location-groups-gbp-link-filtering-42700.html",
-      "date": "2026-12-18T12:41:00+00:00",
-      "description": "Google has made a lot of textual changes to the About location groups and GBP link filtering help document, which was previously named about location groups and filtering. The document was last updated in September 2025; it was updated again this week when Google pushed updates to the help document.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Abruptly Drops Lawsuit Against SerpApi After Multiple Court Setbacks",
-      "link": "https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html",
-      "date": "2026-12-18T12:33:00+00:00",
-      "description": "Google has dropped its lawsuit against SerpApi according to a court filing last night. The filing says, \"Plaintiff Google hereby voluntarily dismisses this action, including all claims asserted in the Second Amended Complaint, without prejudice.\" This comes after Google had multiple setbacks on the lawsuit.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Business Profiles Reviews API v1 Alpha",
-      "link": "https://www.seroundtable.com/google-business-profiles-reviews-api-v1alpha-42790.html",
-      "date": "2026-12-18T12:31:00+00:00",
-      "description": "Google has released an alpha version, v1alpha, of a new Google Business Profiles API. Compared to the stable v4.9 Reviews methods in the legacy Google My Business API, it breaks reviews out into a standalone service, introduces a dedicated review summary endpoint, simplifies resource paths, and modernizes several request and response schemas.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google AI Mode Tests Time Stamping Queries",
-      "link": "https://www.seroundtable.com/google-ai-mode-time-stamping-42748.html",
-      "date": "2026-12-18T12:21:00+00:00",
-      "description": "Google is testing time-stamping the query in the AI Mode results. This way, you know when you asked or queried AI Mode, and it shows you the time you conducted the search.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Business Profiles Logos Near Order Online Links",
-      "link": "https://www.seroundtable.com/google-local-order-online-logo-links-42788.html",
-      "date": "2026-12-18T12:11:00+00:00",
-      "description": "Did you know you can add logos to the order online links within Google local results and your Google Business Profiles? I think this became a thing recently with the new local ordering controls a couple of months ago.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google December 2026 Core Update Has Completed Rolling Out",
-      "link": "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html",
-      "date": "2026-12-18T10:35:00+00:00",
-      "description": "Google's December 2026 broad core update has officially completed rolling out. Google updated the Search status incident report to say this update completed on December 18, 2026 at 5:09 am ET. The rollout took 16 days, but we don't know exactly what time it started on December 2nd because Google forgot to let us know it was rolling out until December 16th.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility via @sejournal, @rollerblader",
       "link": "https://www.searchenginejournal.com/ask-an-seo-how-to-handle-temporarily-out-of-stock-products-without-losing-visibility/595978/",
       "date": "2026-12-17T18:00:58+00:00",
@@ -266,18 +326,6 @@
       ]
     },
     {
-      "title": "Daily Search Forum Recap: December 17, 2026",
-      "link": "https://www.seroundtable.com/recap-12-17-2026-42787.html",
-      "date": "2026-12-17T15:00:00+00:00",
-      "description": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web...",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/",
       "date": "2026-12-17T13:00:13+00:00",
@@ -287,18 +335,6 @@
         "SEO",
         "AI Search",
         "Ads"
-      ]
-    },
-    {
-      "title": "Google To Publishers Losing Google Discover Traffic: Adapt...",
-      "link": "https://www.seroundtable.com/google-to-publishers-adapt-42782.html",
-      "date": "2026-12-17T12:51:00+00:00",
-      "description": "Vikram Dhillon, a Manager, Trust and Safety, Search Discover at Google, told publishers who are losing traffic from Google Discover that they need to adapt. Google is adapting to what users are expecting with these new experiences and, I guess, so should publishers.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -378,42 +414,6 @@
       "link": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
       "date": "2026-12-16T16:53:11+00:00",
       "description": "Google says its latest core update has been rolling out since early December and may take up to three weeks to finish. The post Google&#8217;s December Core Update Rolling Out. It Started On Dec. 2 appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Self-Promoting Software Lists Fell To 2% Of Links In 64 AI Overviews via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-ai-overviews-linked-product-pages-ahead-of-lists-in-64-searches/601815/",
-      "date": "2026-12-16T16:03:28+00:00",
-      "description": "In one comparison of 64 U.S. software searches, Google's AI Overviews almost stopped linking \"best\" lists that name their publisher's own product. The post Self-Promoting Software Lists Fell To 2% Of Links In 64 AI Overviews appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google’s Quality Rater Guidelines Update Is Not Minor As Claimed – 4 Changes Compared via @sejournal, @marie_haynes",
-      "link": "https://www.searchenginejournal.com/googles-quality-rater-guidelines-update-is-not-minor-as-claimed-4-changes-compared/601673/",
-      "date": "2026-12-16T16:00:30+00:00",
-      "description": "Audit your pages against Google's updated rater guidelines: working functionality, truly current information, honest claims, and answers that cover every part of a complex query. The post Google&#8217;s Quality Rater Guidelines Update Is Not Minor As Claimed – 4 Changes Compared appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google Sent A Smaller Share Of Verified Bot Traffic In 2026 via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/",
-      "date": "2026-12-16T14:00:45+00:00",
-      "description": "New year-end bot data shows Google's share of verified bot traffic shrank, while search and AI training crawlers reached similar shares. The post Google Sent A Smaller Share Of Verified Bot Traffic In 2026 appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
