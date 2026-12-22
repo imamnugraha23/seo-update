@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-22T07:58:37.418062+00:00",
+  "updatedAt": "2026-12-22T15:53:46.600830+00:00",
   "items": [
+    {
+      "title": "How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub via @sejournal, @krystal_taing",
+      "link": "https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/",
+      "date": "2026-12-22T15:00:57+00:00",
+      "description": "Set ownership rules and test verification with a mix of franchise and corporate locations before rolling out ChatGPT Business Hub across your network. The post How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "AI Can’t Recommend What It Can’t Verify – AI Visibility Is A Vanity Metric via @sejournal, @theshelleywalsh",
+      "link": "https://www.searchenginejournal.com/ai-cant-recommend-what-it-cant-verify-ai-visibility-is-a-vanity-metric/601664/",
+      "date": "2026-12-22T13:00:32+00:00",
+      "description": "AI mentions don't show foot traffic. At SEJ Live, Steve Wiideman and Allison Townsend shared what local businesses can track instead. The post AI Can&#8217;t Recommend What It Can&#8217;t Verify – AI Visibility Is A Vanity Metric appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google Ads Bringing Negative Keyword Lists To PMax Pay-Per-Lead Goals",
+      "link": "https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html",
+      "date": "2026-12-22T12:51:00+00:00",
+      "description": "Google Ads may be bringing negative keyword lists on the account level to Performance Max for pay-per-lead goals. Ginny Marvin, the Google Ads Liaison, confirmed this with us on X, saying, \"we are exploring negative keyword lists applied at the account level.\"",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Examples Of Sites Getting Hit By Google Search Holiday Updates",
+      "link": "https://www.seroundtable.com/google-search-holiday-update-hits-42813.html",
+      "date": "2026-12-22T12:41:00+00:00",
+      "description": "We had a lot of updates in the past several weeks and with that, we saw a lot of sites get hit hard with their Google Search rankings. I went through X to find examples of people posting graphs of just how hard some of them got hit by some of those updates and some are kind of wild to see.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "WSJ: Google Is Testing New Ad Formats In AI Search Including AI-Answer Ads",
+      "link": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html",
+      "date": "2026-12-22T12:31:00+00:00",
+      "description": "The Wall Street Journal reports that Google is testing changes to its AI ads to improve AI Overviews and AI Mode click-throughs. This includes experimenting with ad placement within an answer, according to documents they have received.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Ads Channel Prioritization & Budget Controls Not Working?",
+      "link": "https://www.seroundtable.com/google-ads-channel-prioritization-not-working-42810.html",
+      "date": "2026-12-22T12:21:00+00:00",
+      "description": "The PPC community was super excited when Google launched channel prioritization feature and budget controls within Google Ads. It is supposed to help control where your ad budget goes and which Google Ads channels it goes to. But it might not work as you expect.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Ads - Lead Intent Scores",
+      "link": "https://www.seroundtable.com/google-ads-lead-intent-scores-42819.html",
+      "date": "2026-12-22T12:15:00+00:00",
+      "description": "Google Ads is piloting something it calls Lead Intent Scores, it was announced a few months ago, but some how I missed it. Lead Intent Scores is a feature where Google AI signals to score incoming leads so your team can prioritize your best prospects.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google On Why Share Of Voice Doesn't Add Up To 100%",
+      "link": "https://www.seroundtable.com/google-share-of-voice-100-42809.html",
+      "date": "2026-12-22T12:11:00+00:00",
+      "description": "Google updated the Merchant Center About AI performance insights help document with a number of changes. The biggest change explains why the Share of Voice metric does not total 100%.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Traffic Drop Or Market Dip? Google Analytics’ AI Adds Trends Data via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/",
@@ -26,10 +122,10 @@
       ]
     },
     {
-      "title": "Google Says Some AI Overviews Can Reflect The Web’s Slant via @sejournal, @MattGSouthern",
+      "title": "LLMs ‘Aren’t Great’ At Some AI Overview Questions, Google Says via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-says-some-ai-overviews-can-reflect-the-webs-slant/602547/",
       "date": "2026-12-21T22:15:22+00:00",
-      "description": "Google says AI Overviews can reflect the web's slant on some open-ended questions. The post Google Says Some AI Overviews Can Reflect The Web&#8217;s Slant appeared first on Search Engine Journal .",
+      "description": "Google says AI Overviews can reflect the web's slant on some open-ended questions. The post LLMs &#8216;Aren&#8217;t Great&#8217; At Some AI Overview Questions, Google Says appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -182,30 +278,6 @@
       ]
     },
     {
-      "title": "Commerce Audiences Policy Update - January 18",
-      "link": "https://www.seroundtable.com/commerce-audiences-policy-update-42800.html",
-      "date": "2026-12-21T12:05:00+00:00",
-      "description": "Google is updating its Commerce Audiences policy on January 18, 2027. Google said that ads served on Google properties using commerce audiences must direct users to the commerce partner's domains.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Confirms: Far Fewer People Click Through To See The Source",
-      "link": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
-      "date": "2026-12-20T19:02:00+00:00",
-      "description": "Google published a blog post on the Google Cloud blog that outright says that \"Far fewer people click through to see the source\" with AI search features and AI search engines. Google even wrote that the \"contract is breaking\" with Google and websites.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Google Apologizes For Post Telling Sites To Use Markdown For AI Bots via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
       "date": "2026-12-20T13:04:43+00:00",
@@ -242,30 +314,6 @@
       ]
     },
     {
-      "title": "Gemini Helium Now On Google AI Mode For Subscribers",
-      "link": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html",
-      "date": "2026-12-18T16:45:00+00:00",
-      "description": "Google AI Mode in Google Search now offers the latest Gemini model, Gemini Helium, for Google AI Pro & Ultra subscribers. Google announced.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Christmas Search Makes You Into A Unique Porcelain Keepsake",
-      "link": "https://www.seroundtable.com/google-search-christmas-porcelain-keepsake-42796.html",
-      "date": "2026-12-18T15:10:00+00:00",
-      "description": "Google Search has launched its Christmas easter egg, this one is similar to the Thanksgiving feature that made you into a parade balloon. The Christmas one makes you into a unique porcelain keepsake.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "3 AI Visibility Reports Measure 3 Different Things – None Show What Users Asked via @sejournal, @TaylorDanRW",
       "link": "https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/",
       "date": "2026-12-18T15:00:08+00:00",
@@ -275,30 +323,6 @@
         "SEO",
         "AI Search",
         "Ads"
-      ]
-    },
-    {
-      "title": "Daily Search Forum Recap: December 18, 2026",
-      "link": "https://www.seroundtable.com/recap-12-18-2026-42793.html",
-      "date": "2026-12-18T15:00:00+00:00",
-      "description": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google's December 2026 core update finished rolling out this morning, after 16 days. Google dropped its lawsuit against SerpApi...",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore",
-      "link": "https://www.seroundtable.com/martin-splitt-leaves-google-42794.html",
-      "date": "2026-12-18T14:15:00+00:00",
-      "description": "Martin Splitt from the Google Search Relations team, someone we have covered here countless times, someone who I have spoken with countless times, is leaving Google after 8 years. He said the reason is that \"leadership and the search organization at Google have changed,\" which \"means a different attitude at work,\" he explained. He said this different attitude is \"one that I'm not feeling at home in anymore.\"",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -390,30 +414,6 @@
       "link": "https://www.searchenginejournal.com/google-ads-rolls-out-new-search-insights-report/601886/",
       "date": "2026-12-16T23:50:38+00:00",
       "description": "The new Google Ads Search Insights report connects search terms, ad copy, and landing pages, showing where Google AI changed what advertisers served. The post Google Ads Rolls Out New Search Insights Report appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google Announces January Core Update With December’s Still Rolling Out via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/",
-      "date": "2026-12-16T23:20:13+00:00",
-      "description": "Google has scheduled its next core update before the current rollout ends. The next one focuses on how Google evaluates content, including freshness. The post Google Announces January Core Update With December&#8217;s Still Rolling Out appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Alchemer Launches Iris, an AI-Native Customer Feedback Platform",
-      "link": "https://www.searchenginejournal.com/alchemer-launches-iris-an-ai-native-customer-experience-platform-spn/601599/",
-      "date": "2026-12-16T20:31:40+00:00",
-      "description": "Alchemer's AI-native platform helps marketing, CX and research teams act on surveys, reviews and listings data. General availability begins in Q1 2027. The post Alchemer Launches Iris, an AI-Native Customer Feedback Platform appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
