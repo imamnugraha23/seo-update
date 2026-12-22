@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2026-12-22T15:53:46.600830+00:00",
+  "updatedAt": "2026-12-22T21:28:35.804113+00:00",
   "items": [
+    {
+      "title": "Google Server Lets AI Assistants Query Search Console Data via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/",
+      "date": "2026-12-22T21:09:52+00:00",
+      "description": "Google runs a Search Console MCP server that lets AI assistants query performance data. It isn't on Google's list of supported MCP servers. The post Google Server Lets AI Assistants Query Search Console Data appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Your AI Prompt Isn’t The Search Query via @sejournal, @chrisgreenseo",
+      "link": "https://www.searchenginejournal.com/your-ai-prompt-isnt-the-search-query/602358/",
+      "date": "2026-12-22T20:00:30+00:00",
+      "description": "How much does ChatGPT memory change what gets recommended? Chris Green tested one prompt across four accounts with different histories. Here's what shifted. The post Your AI Prompt Isn’t The Search Query appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google Search Console MCP Leaked",
+      "link": "https://www.seroundtable.com/google-search-console-mcp-42834.html",
+      "date": "2026-12-22T18:40:00+00:00",
+      "description": "Google seems to have a Google Search Console MCP, this is different but complementary to the Google Search Console API that Google officially added AI click data to recently. In summary, APIs (application programming interfaces) are built for human developers to write rigid, predictable code, while MCP (Model Context Protocol) is built for AI models to dynamically discover and use tools on their own.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "1 PMax Campaign, 3 ROAS Numbers – How We Use Each One",
+      "link": "https://www.searchenginejournal.com/1-pmax-campaign-3-roas-numbers-how-we-use-each-one/600917/",
+      "date": "2026-12-22T18:00:38+00:00",
+      "description": "A geographic holdout test gave one advertiser reason to halve PMax spend and raise bidding targets after the ads appeared to fall short of break-even. The post 1 PMax Campaign, 3 ROAS Numbers – How We Use Each One appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google Search Kwanzaa Decorations Are Live",
+      "link": "https://www.seroundtable.com/google-kwanzaa-search-42824.html",
+      "date": "2026-12-22T16:20:00+00:00",
+      "description": "Google also launched its Kwanzaa decorations and animation for the holiday today. If you search for Kwanzaa, you will see the mishumaa saba icon at the bottom. If you click on it, you get this animation.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Search & AI Mode Christmas Snowflakes Animation",
+      "link": "https://www.seroundtable.com/google-christmas-snow-flakes-42823.html",
+      "date": "2026-12-22T15:57:00+00:00",
+      "description": "Google has yet another Christmas winter holiday easter egg - snowflakes. When you search for [All I Want For Christmas] or other Christmas holiday variations, you get snowflakes falling down from the top of the screen. This works on Google Search and on AI Mode, give it a try.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Christmas Celebration 2026 Doodle Logo",
+      "link": "https://www.seroundtable.com/google-christmas-celebration-2026-doodle-42821.html",
+      "date": "2026-12-22T15:01:00+00:00",
+      "description": "Google is rolling out its \"Christmas Celebration 2026\" Doodle on Google homepages starting on December 23rd. You can see it now if you go to a place where it is already December 23rd, like Australia. Here is a screenshot of Doodle on the Google home page.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub via @sejournal, @krystal_taing",
       "link": "https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/",
@@ -11,6 +95,18 @@
         "SEO",
         "AI Search",
         "Ads"
+      ]
+    },
+    {
+      "title": "Daily Search Forum Recap: December 22, 2026",
+      "link": "https://www.seroundtable.com/recap-12-22-2026-42820.html",
+      "date": "2026-12-22T15:00:00+00:00",
+      "description": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google Ads is testing new ad formats for AI Mode and AI Overviews...",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
       ]
     },
     {
@@ -218,66 +314,6 @@
       ]
     },
     {
-      "title": "Google Posts Confusing Advice On Markdown Files & llms.txt",
-      "link": "https://www.seroundtable.com/google-markdown-files-llms-txt-42805.html",
-      "date": "2026-12-21T12:51:00+00:00",
-      "description": "Google also posted what appears to be contradictory advice around using markdown files and llms.txt for SEO purposes. This is from the same Google Cloud blog post where Google wrote that AI search sends \"far fewer people click through to see the source\" and the \"contract is breaking\" with Google and websites.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Once Again Blames Web Content For Race Based AI Overview Response",
-      "link": "https://www.seroundtable.com/google-racist-ai-overview-42806.html",
-      "date": "2026-12-21T12:41:00+00:00",
-      "description": "In July, Google blamed the web content for a race-based AI Overview response and then pushed out an update to resolve the issue. This weekend, it seems Google did the same, blaming the web for a race-based AI-generated answer in the AI Overviews.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google To Update AI Mode Previous Thread Detection System",
-      "link": "https://www.seroundtable.com/google-ai-mode-previous-threads-42808.html",
-      "date": "2026-12-21T12:31:00+00:00",
-      "description": "Google recently released a change intended to better predict whether a searcher is issuing a new query or resuming a previous thread. Supposedly, this system isn't working properly for all queries, and Google will work to address those types of queries.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Search Console Filters Out Many Spam-Generated 404 Pages",
-      "link": "https://www.seroundtable.com/google-search-console-filters-out-spammy-404-pages-42795.html",
-      "date": "2026-12-21T12:21:00+00:00",
-      "description": "Google's John Mueller confirmed that the 404s listed in Search Console already go through a filter to weed out 404 pages generated by spammy third-party websites. The goal is to help you find real 404 pages, not fake ones that shouldn't be a concern.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Business Profiles: Age-Restricted Businesses Require Storefronts",
-      "link": "https://www.seroundtable.com/google-age-restricted-businesses-require-storefronts-42797.html",
-      "date": "2026-12-21T12:11:00+00:00",
-      "description": "Google updated some of its Google Business Profiles documentation to specify that businesses with age-restricted products or services must have and maintain an eligible storefront to be listed in Google Search and Google Maps.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Google Apologizes For Post Telling Sites To Use Markdown For AI Bots via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
       "date": "2026-12-20T13:04:43+00:00",
@@ -378,42 +414,6 @@
       "link": "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/",
       "date": "2026-12-17T16:00:56+00:00",
       "description": "Google now counts three of five steps between an AI answer and revenue. Here is where Search Console's AI click data stops. The post Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/",
-      "date": "2026-12-17T13:00:13+00:00",
-      "description": "SEJ panelists sort this year's AI search changes into what to keep and drop next year, from tracking and ads to agents and brand pages. The post What To Keep &#038; Drop In AI Search For 2027 – Google, ChatGPT &#038; Agents appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google’s Sign-In Wall Stops Some Rank Checks At Position 30 via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/",
-      "date": "2026-12-17T01:36:10+00:00",
-      "description": "Rank tracking vendors say their signed-out checks of Google now hit a sign-in page instead of deeper results, after the first few pages. The post Google’s Sign-In Wall Stops Some Rank Checks At Position 30 appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google Ads Rolls Out New Search Insights Report via @sejournal, @brookeosmundson",
-      "link": "https://www.searchenginejournal.com/google-ads-rolls-out-new-search-insights-report/601886/",
-      "date": "2026-12-16T23:50:38+00:00",
-      "description": "The new Google Ads Search Insights report connects search terms, ad copy, and landing pages, showing where Google AI changed what advertisers served. The post Google Ads Rolls Out New Search Insights Report appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
