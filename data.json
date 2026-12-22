@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-21T18:58:40.234705+00:00",
+  "updatedAt": "2026-12-22T01:26:45.048326+00:00",
   "items": [
+    {
+      "title": "Traffic Drop Or Market Dip? Google Analytics’ AI Adds Trends Data via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/",
+      "date": "2026-12-21T23:26:35+00:00",
+      "description": "Google Analytics' AI assistant now pulls in Google Trends data, letting you ask whether an organic traffic drop matches lower search interest in your category. The post Traffic Drop Or Market Dip? Google Analytics&#8217; AI Adds Trends Data appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "OpenAI Updates Ad Policy: Won't Show Ads For Sensitive Health, Legal, Or Financial Issues",
+      "link": "https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html",
+      "date": "2026-12-21T22:40:00+00:00",
+      "description": "OpenAI updated its ad policies document today to say that it won't show ads alongside ChatGPT content focused on sensitive health, legal, or financial issues. OpenAI also specified many other scenarios where it won't show ads in the chat timeline.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Says Some AI Overviews Can Reflect The Web’s Slant via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-says-some-ai-overviews-can-reflect-the-webs-slant/602547/",
+      "date": "2026-12-21T22:15:22+00:00",
+      "description": "Google says AI Overviews can reflect the web's slant on some open-ended questions. The post Google Says Some AI Overviews Can Reflect The Web&#8217;s Slant appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Your Direct Traffic May Be Mostly Link Clicks, Google’s Mueller Says via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/your-direct-traffic-may-be-mostly-link-clicks-googles-mueller-says/602541/",
+      "date": "2026-12-21T21:23:20+00:00",
+      "description": "A Google Search Advocate thinks most direct traffic outside big brands is probably link clicks, and he'd rather study attributed visits than extrapolate. The post Your Direct Traffic May Be Mostly Link Clicks, Google&#8217;s Mueller Says appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
     {
       "title": "WordPress SEO Checklist For 2027 – 14 Steps Before You Launch via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist/",
@@ -278,18 +326,6 @@
       ]
     },
     {
-      "title": "Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four...",
-      "link": "https://www.seroundtable.com/video-12-18-2026-42789.html",
-      "date": "2026-12-18T13:01:00+00:00",
-      "description": "This week, Google told us, to our surprise, that the December 2026 core update started to roll out on December 2nd, yea, two weeks late. But Google preannounced the January 2027 core update a few hours later...",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "How Many Conversions Sell A Car – The PPC Measurement Question To Ask via @sejournal, @gregjarboe",
       "link": "https://www.searchenginejournal.com/how-many-conversions-sell-a-car-the-ppc-measurement-question-to-ask/601361/",
       "date": "2026-12-18T13:00:27+00:00",
@@ -378,42 +414,6 @@
       "link": "https://www.searchenginejournal.com/alchemer-launches-iris-an-ai-native-customer-experience-platform-spn/601599/",
       "date": "2026-12-16T20:31:40+00:00",
       "description": "Alchemer's AI-native platform helps marketing, CX and research teams act on surveys, reviews and listings data. General availability begins in Q1 2027. The post Alchemer Launches Iris, an AI-Native Customer Feedback Platform appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google Ads Accounts Can Be Over-Optimized – 4 Signs Efficiency Is Costing You Growth",
-      "link": "https://www.searchenginejournal.com/google-ads-accounts-can-be-over-optimized-4-signs-efficiency-is-costing-you-growth/598151/",
-      "date": "2026-12-16T20:00:37+00:00",
-      "description": "Spot when tight Google Ads controls stall growth and use a dedicated test budget to reach new customers. The post Google Ads Accounts Can Be Over-Optimized – 4 Signs Efficiency Is Costing You Growth appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Integrated Marketing Starts With One Market Story – The Work Most Often Left Undone",
-      "link": "https://www.searchenginejournal.com/integrated-marketing-starts-with-one-market-story-most-teams-skip-it/597441/",
-      "date": "2026-12-16T18:00:00+00:00",
-      "description": "Connect your marketing channels around a shared story, aligned teams, and CRM data to build buyer journeys that keep moving. The post Integrated Marketing Starts With One Market Story – The Work Most Often Left Undone appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google’s December Core Update Rolling Out. It Started On Dec. 2 via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
-      "date": "2026-12-16T16:53:11+00:00",
-      "description": "Google says its latest core update has been rolling out since early December and may take up to three weeks to finish. The post Google&#8217;s December Core Update Rolling Out. It Started On Dec. 2 appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
