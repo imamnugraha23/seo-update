@@ -1,6 +1,114 @@
 {
-  "updatedAt": "2026-12-24T08:52:53.909973+00:00",
+  "updatedAt": "2026-12-24T16:30:57.326745+00:00",
   "items": [
+    {
+      "title": "An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See via @sejournal, @DuaneForrester",
+      "link": "https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/",
+      "date": "2026-12-24T15:00:25+00:00",
+      "description": "Agent readiness checklists measure what a site publishes. A task test shows whether a customer's agent can actually do business with you. The post An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Daily Search Forum Recap: December 24, 2026",
+      "link": "https://www.seroundtable.com/recap-12-24-2026-42846.html",
+      "date": "2026-12-24T15:00:00+00:00",
+      "description": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. OpenAI documents how ChatGPT Search ranks web results...",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints",
+      "link": "https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/",
+      "date": "2026-12-24T13:00:44+00:00",
+      "description": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates. The post AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
+      "link": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
+      "date": "2026-12-24T12:51:00+00:00",
+      "description": "OpenAI published a new document explaining how ChatGPT search ranks web results, how memory can affect search, and how to personalize your experience. The document, titled ChatGPT search recommendation, ranking, and personalization, was posted last night.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Ads Web Advertiser Console Now Supports Dark Mode",
+      "link": "https://www.seroundtable.com/google-ads-dark-mode-42845.html",
+      "date": "2026-12-24T12:41:00+00:00",
+      "description": "Google Ads has rolled out dark mode support within the Google Ads web interface. It has supported dark mode in the Google Ads mobile app since 2020. But now the Google Ads web advertiser console supports it as well; it only took 6 years.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Bing Christmas Snow Globe On Home Page & Search Results",
+      "link": "https://www.seroundtable.com/bing-christmas-snow-globe-42848.html",
+      "date": "2026-12-24T12:36:00+00:00",
+      "description": "Microsoft has added more holiday spirit to Bing Search, including a snow globe on the home page and interactive features. It also adds a snow globe feature in Bing search results that you can shake and light up.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Ads In AI Overviews With More Detailed Ad Descriptions",
+      "link": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html",
+      "date": "2026-12-24T12:31:00+00:00",
+      "description": "Google Ads is testing adding more detailed ad descriptions and summaries above the ads within the AI Overviews. Google is writing an introductory line and then listing bullet-point summaries for the ads it shows directly below'\"it seems redundant, but maybe this is part of the test for the \"Intentional Discovery\" ads we covered earlier this week?",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Business Profile Adds Faster Phone & Email Verification",
+      "link": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html",
+      "date": "2026-12-24T12:21:00+00:00",
+      "description": "Google added new \"Faster\" options to verify your phone number and email address within Google Business Profiles. If you see a \"Faster\" label on a specific phone number or email address when verifying your business and you select it, the verification process should be expedited.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Merchant Center Image Size Update & Automatic Image Update Guide",
+      "link": "https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html",
+      "date": "2026-12-24T12:11:00+00:00",
+      "description": "Google's Victoria Kroll posted more details and a much larger FAQ on the Google Merchant Center automatic image improvements for low-resolution product images. She posted this in the Google Merchant Center help forums and wrote:",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
@@ -14,10 +122,10 @@
       ]
     },
     {
-      "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
+      "title": "Prompt Injection Accusation Hits Major Brand’s AI Agent File via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
       "date": "2026-12-23T23:22:03+00:00",
-      "description": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice. The post Major Brand Accused Of Prompt Injection Over Its AI Agent File appeared first on Search Engine Journal .",
+      "description": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice. The post Prompt Injection Accusation Hits Major Brand&#8217;s AI Agent File appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -86,10 +194,10 @@
       ]
     },
     {
-      "title": "Stop Chasing Prompt Volume And Start Understanding Customer Problems via @sejournal, @billhunt",
+      "title": "A Keyword Planner For AI Won’t Fix GEO – Customer Decisions Will via @sejournal, @billhunt",
       "link": "https://www.searchenginejournal.com/stop-chasing-prompt-volume-and-start-understanding-customer-problems/595826/",
       "date": "2026-12-23T15:00:39+00:00",
-      "description": "Move beyond prompt volume to test whether AI recommends your product for real customer needs and reveal gaps in evidence and product fit. The post Stop Chasing Prompt Volume And Start Understanding Customer Problems appeared first on Search Engine Journal .",
+      "description": "Move beyond prompt volume to test whether AI recommends your product for real customer needs and reveal gaps in evidence and product fit. The post A Keyword Planner For AI Won&#8217;t Fix GEO – Customer Decisions Will appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -110,10 +218,10 @@
       ]
     },
     {
-      "title": "Google To Require Permission For AI Agents In Display & Video 360 via @sejournal, @MattGSouthern",
+      "title": "Your AI Agent May Need Google’s OK In Search Ads 360 via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/",
       "date": "2026-12-23T13:04:55+00:00",
-      "description": "Google plans to require permission for AI agents in Display & Video 360. The policies also cover Search Ads 360, but don't list Google Ads. The post Google To Require Permission For AI Agents In Display &#038; Video 360 appeared first on Search Engine Journal .",
+      "description": "Google plans to require permission for AI agents in Display & Video 360. The policies also cover Search Ads 360, but don't list Google Ads. The post Your AI Agent May Need Google&#8217;s OK In Search Ads 360 appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -122,10 +230,10 @@
       ]
     },
     {
-      "title": "Why Reddit Still Matters For Organic Discovery (Even With AI In The Mix)",
+      "title": "Reddit Still Ranks On B2B Buying Terms – Google’s AI Overviews Cite It Too",
       "link": "https://www.searchenginejournal.com/why-reddit-still-matters-for-organic-discovery-even-with-ai-in-the-mix/600948/",
       "date": "2026-12-23T13:00:43+00:00",
-      "description": "B2B subreddits still rank on the search terms buyers use, and Google's AI Overviews cite them too. Here is the data and how to compete. The post Why Reddit Still Matters For Organic Discovery (Even With AI In The Mix) appeared first on Search Engine Journal .",
+      "description": "B2B subreddits still rank on the search terms buyers use, and Google's AI Overviews cite them too. Here is the data and how to compete. The post Reddit Still Ranks On B2B Buying Terms – Google&#8217;s AI Overviews Cite It Too appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -290,42 +398,6 @@
       ]
     },
     {
-      "title": "Google Search Kwanzaa Decorations Are Live",
-      "link": "https://www.seroundtable.com/google-kwanzaa-search-42824.html",
-      "date": "2026-12-22T16:20:00+00:00",
-      "description": "Google also launched its Kwanzaa decorations and animation for the holiday today. If you search for Kwanzaa, you will see the mishumaa saba icon at the bottom. If you click on it, you get this animation.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Search & AI Mode Christmas Snowflakes Animation",
-      "link": "https://www.seroundtable.com/google-christmas-snow-flakes-42823.html",
-      "date": "2026-12-22T15:57:00+00:00",
-      "description": "Google has yet another Christmas winter holiday easter egg - snowflakes. When you search for [All I Want For Christmas] or other Christmas holiday variations, you get snowflakes falling down from the top of the screen. This works on Google Search and on AI Mode, give it a try.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Christmas Celebration 2026 Doodle Logo",
-      "link": "https://www.seroundtable.com/google-christmas-celebration-2026-doodle-42821.html",
-      "date": "2026-12-22T15:01:00+00:00",
-      "description": "Google is rolling out its \"Christmas Celebration 2026\" Doodle on Google homepages starting on December 23rd. You can see it now if you go to a place where it is already December 23rd, like Australia. Here is a screenshot of Doodle on the Google home page.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub Now via @sejournal, @krystal_taing",
       "link": "https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/",
       "date": "2026-12-22T15:00:57+00:00",
@@ -338,82 +410,10 @@
       ]
     },
     {
-      "title": "Daily Search Forum Recap: December 22, 2026",
-      "link": "https://www.seroundtable.com/recap-12-22-2026-42820.html",
-      "date": "2026-12-22T15:00:00+00:00",
-      "description": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google Ads is testing new ad formats for AI Mode and AI Overviews...",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "AI Can’t Recommend What It Can’t Verify – AI Visibility Is A Vanity Metric via @sejournal, @theshelleywalsh",
       "link": "https://www.searchenginejournal.com/ai-cant-recommend-what-it-cant-verify-ai-visibility-is-a-vanity-metric/601664/",
       "date": "2026-12-22T13:00:32+00:00",
       "description": "AI mentions don't show foot traffic. At SEJ Live, Steve Wiideman and Allison Townsend shared what local businesses can track instead. The post AI Can&#8217;t Recommend What It Can&#8217;t Verify – AI Visibility Is A Vanity Metric appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google Ads Bringing Negative Keyword Lists To PMax Pay-Per-Lead Goals",
-      "link": "https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html",
-      "date": "2026-12-22T12:51:00+00:00",
-      "description": "Google Ads may be bringing negative keyword lists on the account level to Performance Max for pay-per-lead goals. Ginny Marvin, the Google Ads Liaison, confirmed this with us on X, saying, \"we are exploring negative keyword lists applied at the account level.\"",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Examples Of Sites Getting Hit By Google Search Holiday Updates",
-      "link": "https://www.seroundtable.com/google-search-holiday-update-hits-42813.html",
-      "date": "2026-12-22T12:41:00+00:00",
-      "description": "We had a lot of updates in the past several weeks and with that, we saw a lot of sites get hit hard with their Google Search rankings. I went through X to find examples of people posting graphs of just how hard some of them got hit by some of those updates and some are kind of wild to see.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "WSJ: Google Is Testing New Ad Formats In AI Search Including AI-Answer Ads",
-      "link": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html",
-      "date": "2026-12-22T12:31:00+00:00",
-      "description": "The Wall Street Journal reports that Google is testing changes to its AI ads to improve AI Overviews and AI Mode click-throughs. This includes experimenting with ad placement within an answer, according to documents they have received.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Adds Trends Search Interest To Ask Advisor In Analytics via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/traffic-drop-or-market-dip-google-analytics-ai-adds-trends-data/602564/",
-      "date": "2026-12-21T23:26:35+00:00",
-      "description": "Google Analytics' AI assistant now pulls in Google Trends data, letting you ask whether an organic traffic drop matches lower search interest in your category. The post Google Adds Trends Search Interest To Ask Advisor In Analytics appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "LLMs ‘Aren’t Great’ At Some AI Overview Questions, Google Says via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-says-some-ai-overviews-can-reflect-the-webs-slant/602547/",
-      "date": "2026-12-21T22:15:22+00:00",
-      "description": "Google says AI Overviews can reflect the web's slant on some open-ended questions. The post LLMs &#8216;Aren&#8217;t Great&#8217; At Some AI Overview Questions, Google Says appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
