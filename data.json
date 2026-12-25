@@ -1,11 +1,107 @@
 {
-  "updatedAt": "2026-12-25T09:01:14.433446+00:00",
+  "updatedAt": "2026-12-25T16:36:23.445201+00:00",
   "items": [
     {
-      "title": "OpenAI Explains How ChatGPT Search Ranks Web Results via @sejournal, @MattGSouthern",
+      "title": "Daily Search Forum Recap: December 25, 2026",
+      "link": "https://www.seroundtable.com/recap-12-25-2026-42858.html",
+      "date": "2026-12-25T15:00:00+00:00",
+      "description": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google said the Search Console MCP will be taken down. John Mueller, 19 years in a row...",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features",
+      "link": "https://www.seroundtable.com/video-12-25-2026-42849.html",
+      "date": "2026-12-25T13:01:00+00:00",
+      "description": "Merry Christmas and Happy Holidays - this week we covered that blog post Google deleted that admitted fewer people click through from AI search and that it broke its contract with the web. Google also had confusing markdown",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "All SEOs Want For Christmas – 6 More Things From Google via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/",
+      "date": "2026-12-25T13:00:00+00:00",
+      "description": "Our Thanksgiving wish came true within a week. So here's our Christmas list, from gift tags on AI clicks to page 4 of search results. The post All SEOs Want For Christmas – 6 More Things From Google appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google's John Mueller Working On Christmas (2026 Edition)",
+      "link": "https://www.seroundtable.com/google-john-mueller-working-on-christmas-42855.html",
+      "date": "2026-12-25T12:51:00+00:00",
+      "description": "For the past 19 or so years, Google's John Mueller has worked on Christmas to support those who need help with their Google Search ranking and SEO concerns.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Google Asking If The Discover Feed Is Too Salesy",
+      "link": "https://www.seroundtable.com/google-discover-feed-selling-survery-41387.html",
+      "date": "2026-12-25T12:41:00+00:00",
+      "description": "Sometimes the Google Discover feed might show you products or stories about products or services. And Google wants to know, if by doing that, the Discover feed is too salesy and pushing products and services on you too much.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Bing Tests Dotted Underlines In Search Snippets",
+      "link": "https://www.seroundtable.com/bing-dotted-underlines-search-snippets-41635.html",
+      "date": "2026-12-25T12:31:00+00:00",
+      "description": "Microsoft Bing is testing dotted underlined words in the search results snippet. I believe you can click on the dotted underlined word and be taken to a new set of search results.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Bing Home Page Continue Exploring Box With Previous Queries",
+      "link": "https://www.seroundtable.com/bing-continue-exploring-42212.html",
+      "date": "2026-12-25T12:21:00+00:00",
+      "description": "Microsoft is testing a new box on the Bing Search home page that says \"Continue exploring.\" The box appears to show previous searches and queries the searcher has entered, prompting them to return to those searches to continue exploring those topics.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Bing Tests Underlined Search Descriptions",
+      "link": "https://www.seroundtable.com/bing-testing-underlined-search-descriptions-41579.html",
+      "date": "2026-12-25T12:11:00+00:00",
+      "description": "Microsoft Bing is testing underlining the search descriptions when you hover your mouse cursor over the Bing Search result snippets. I don't think we've seen Bing test this with the description, we have with the title in the snippet but not the description.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "How To Check ChatGPT Search Without Memory, Per OpenAI’s Help Page via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
       "date": "2026-12-25T02:25:03+00:00",
-      "description": "OpenAI's help page names relevance, recency and intent as factors in ChatGPT search results and explains how Memory can change the searches ChatGPT runs. The post OpenAI Explains How ChatGPT Search Ranks Web Results appeared first on Search Engine Journal .",
+      "description": "OpenAI's help page names relevance, recency and intent as factors in ChatGPT search results and explains how Memory can change the searches ChatGPT runs. The post How To Check ChatGPT Search Without Memory, Per OpenAI&#8217;s Help Page appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -86,10 +182,10 @@
       ]
     },
     {
-      "title": "AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints",
+      "title": "AI Visibility Scores Hide Critical Brand Sentiment – Findings From 46,621 Datapoints",
       "link": "https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/",
       "date": "2026-12-24T13:00:44+00:00",
-      "description": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates. The post AI Visibility Without Sentiment Is Missing The Critical Metric – Findings From 46,621 Datapoints appeared first on Search Engine Journal .",
+      "description": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility can differ in sentiment, caveats, and recommendation rates. The post AI Visibility Scores Hide Critical Brand Sentiment – Findings From 46,621 Datapoints appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -266,18 +362,6 @@
       ]
     },
     {
-      "title": "Daily Search Forum Recap: December 23, 2026",
-      "link": "https://www.seroundtable.com/recap-12-23-2026-42841.html",
-      "date": "2026-12-23T15:00:00+00:00",
-      "description": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web...",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Your AI Agent May Need Google’s OK In Search Ads 360 via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/",
       "date": "2026-12-23T13:04:55+00:00",
@@ -299,78 +383,6 @@
         "SEO",
         "AI Search",
         "Ads"
-      ]
-    },
-    {
-      "title": "Google Ads Is Not Blocking AI Agents Yet",
-      "link": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html",
-      "date": "2026-12-23T12:51:00+00:00",
-      "description": "For the past couple of weeks, rumors have circulated that Google Ads has blocked, or will block, AI agents, agentic browsers, and other automated AI methods used to run ad campaigns. It is not true, but Google did send out emails about these being prohibited for use with Google Ad Manager, Search Ads 360 and more Google Platform Programs.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google: Content Marketing In Competitive Niches Not Enough",
-      "link": "https://www.seroundtable.com/google-on-content-marketing-in-competitive-niches-42822.html",
-      "date": "2026-12-23T12:41:00+00:00",
-      "description": "Google's John Mueller said that content marketing alone isn't enough for a new website to rank well in a competitive niche. He wrote on Bluesky that this new site needs to \"show that the value to the web persists past the content marketing.\"",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google's Next Spam Target: AI Visibility Abuse & Inauthentic Mentions",
-      "link": "https://www.seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html",
-      "date": "2026-12-23T12:31:00+00:00",
-      "description": "Soon, we will have a new or updated Google site reputation abuse policy to address publishers and websites that sell AI visibility by piggybacking on the reputation of their domains. Mark Stenberg from Adweek wrote that The Atlantic is selling AI visibility advertising as a new product.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Ads Expands AI Campaign Translation Tool Languages",
-      "link": "https://www.seroundtable.com/google-ads-expands-ai-campaign-translation-42840.html",
-      "date": "2026-12-23T12:28:00+00:00",
-      "description": "Google Ads has updated the AI campaign localization tool for Search campaigns help documentation with a ton of minor changes as well as expanding this tool to many more languages. In fact, Google even changed the words \"localization\" to \"translation\" throughout the whole document - it use to be named \"AI campaign localization tool\" and is now the \"AI campaign translation tool.\"",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Ads: Canceled Accounts May Not Be Able To Be Reactivated",
-      "link": "https://www.seroundtable.com/google-ads-canceled-accounts-may-not-be-able-to-be-reactivated-42815.html",
-      "date": "2026-12-23T12:21:00+00:00",
-      "description": "Google updated its ads documentation to add a line stating that if your Google Ads account was canceled for an extended period, Google may be unable to reactivate it. Google wrote, \"If your account remains canceled for an extended period of time, you may not have the option to reactivate the account.\"",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Ads On How To Remove Google AI-Generated Assets",
-      "link": "https://www.seroundtable.com/google-ads-removing-ai-generated-assets-42811.html",
-      "date": "2026-12-23T12:11:00+00:00",
-      "description": "Google Ads has a new help document on how to remove Google AI-generated assets. The document says that you can remove Google AI-generated assets from multiple campaigns directly in the \"Associations\" report within Google Ads. This is to \"make managing your campaign in Google Ads easier,\" Google wrote.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -402,18 +414,6 @@
       "link": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/",
       "date": "2026-12-22T22:30:00+00:00",
       "description": "One dataset shows how three big community sites moved in U.S. search across Google's latest core update, and how two have changed direction this year. The post Reddit Lost Google Visibility In December While Yelp &amp; YouTube Gained appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google Runs A Search Console MCP Server It Doesn’t List via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/",
-      "date": "2026-12-22T21:09:52+00:00",
-      "description": "Google runs a Search Console MCP server that lets AI assistants query performance data. It isn't on Google's list of supported MCP servers. The post Google Runs A Search Console MCP Server It Doesn&#8217;t List appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
