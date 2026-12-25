@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-24T21:35:25.141242+00:00",
+  "updatedAt": "2026-12-25T01:52:27.747284+00:00",
   "items": [
+    {
+      "title": "Mueller’s Worry About A New Affiliate Site: Single-Prompt Pages via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/",
+      "date": "2026-12-25T00:52:47+00:00",
+      "description": "A Google Search Advocate worries a new affiliate site contains many single-prompt pages that add little to the web, leaving little reason to index them. The post Mueller&#8217;s Worry About A New Affiliate Site: Single-Prompt Pages appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google: The Search Console MCP To Be Taken Down",
+      "link": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html",
+      "date": "2026-12-24T22:43:00+00:00",
+      "description": "John Mueller, Search Relations team lead at Google, confirmed this afternoon that the Google Search Console MCP server will be taken down. He said this it is \"not an official MCP server yet,\" and \"it will be taken down again soon.\"",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Google Research Uses Tuples To Evaluate Sources In AI Answers via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/",
@@ -158,10 +182,10 @@
       ]
     },
     {
-      "title": "Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ via @sejournal, @MattGSouthern",
+      "title": "WordPress 7.2’s Random Post URL Can Be Turned Off Without Code via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/",
       "date": "2026-12-23T21:34:31+00:00",
-      "description": "WordPress 7.2 is on about half of self-hosted WordPress sites, and some people who manage client sites are turning off its default-on random post redirect. The post Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ appeared first on Search Engine Journal .",
+      "description": "WordPress 7.2 is on about half of self-hosted WordPress sites, and some people who manage client sites are turning off its default-on random post redirect. The post WordPress 7.2&#8217;s Random Post URL Can Be Turned Off Without Code appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -390,30 +414,6 @@
       "link": "https://www.searchenginejournal.com/your-ai-prompt-isnt-the-search-query/602358/",
       "date": "2026-12-22T20:00:30+00:00",
       "description": "How much does ChatGPT memory change what gets recommended? Chris Green tested one prompt across four accounts with different histories. Here's what shifted. The post Your AI Prompt Isn’t The Search Query appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google Search Console MCP Leaked",
-      "link": "https://www.seroundtable.com/google-search-console-mcp-42834.html",
-      "date": "2026-12-22T18:40:00+00:00",
-      "description": "Google seems to have a Google Search Console MCP, this is different but complementary to the Google Search Console API that Google officially added AI click data to recently. In summary, APIs (application programming interfaces) are built for human developers to write rigid, predictable code, while MCP (Model Context Protocol) is built for AI models to dynamically discover and use tools on their own.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "1 PMax Campaign, 3 ROAS Numbers – How We Use Each One",
-      "link": "https://www.searchenginejournal.com/1-pmax-campaign-3-roas-numbers-how-we-use-each-one/600917/",
-      "date": "2026-12-22T18:00:38+00:00",
-      "description": "A geographic holdout test gave one advertiser reason to halve PMax spend and raise bidding targets after the ads appeared to fall short of break-even. The post 1 PMax Campaign, 3 ROAS Numbers – How We Use Each One appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
