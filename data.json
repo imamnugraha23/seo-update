@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-29T02:24:48.691327+00:00",
+  "updatedAt": "2026-12-29T10:02:37.074104+00:00",
   "items": [
+    {
+      "title": "Thank you, 2026! (With extra confetti and rubber chickens!)",
+      "link": "https://developers.google.com/search/blog/2026/12/thank-you-2026",
+      "date": "2026-12-29T00:00:00+00:00",
+      "description": "Happy end of the year, everyone! 2026 is almost wrapped up! (Seriously, where did the year go?!)",
+      "source": "Google Search Central",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "LinkedIn Company Page Rankings Hit In Google Search",
       "link": "https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html",
@@ -50,10 +62,10 @@
       ]
     },
     {
-      "title": "I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust via @sejournal, @gregjarboe",
+      "title": "I Fact-Checked 6 Think With Google Articles – PPC Pros Can Trust The Road Map, Not The ROAS via @sejournal, @gregjarboe",
       "link": "https://www.searchenginejournal.com/i-fact-checked-6-think-with-google-articles/602296/",
       "date": "2026-12-28T13:00:34+00:00",
-      "description": "Think with Google offers a clear view of Google's ad priorities, but just 21 models underpin its claim of 53% higher Demand Gen ROAS. The post I Fact-Checked 6 Think With Google Articles – Here’s What PPC Pros Can Trust appeared first on Search Engine Journal .",
+      "description": "Think with Google offers a clear view of Google's ad priorities, but just 21 models underpin its claim of 53% higher Demand Gen ROAS. The post I Fact-Checked 6 Think With Google Articles – PPC Pros Can Trust The Road Map, Not The ROAS appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -522,18 +534,6 @@
       "link": "https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc",
       "date": "2026-09-24T00:00:00+00:00",
       "description": "Understanding how users find your content is crucial for any publisher or site owner. As Search evolves to include more visual and multimodal experiences, we want to ensure you have the data you need to analyze your performance.",
-      "source": "Google Search Central",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Search Central Live Deep Dive Europe 2026: Meet the community speakers",
-      "link": "https://developers.google.com/search/blog/2026/09/scl-dd-europe-2026-community-speakers",
-      "date": "2026-09-16T00:00:00+00:00",
-      "description": "It&#39;s happening! We are absolutely pumped that we&#39;re just about two weeks away from Search Central Live Deep Dive Europe 2026! From September 30 to October 2, 2026, the Google Search Central team is heading to the gorgeous city of Barcelona, Spain for three days of deep technical exploration, networking, and collaboration.",
       "source": "Google Search Central",
       "tags": [
         "Google",
