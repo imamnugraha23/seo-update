@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-29T18:03:03.382920+00:00",
+  "updatedAt": "2026-12-29T23:40:02.983617+00:00",
   "items": [
+    {
+      "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
+      "date": "2026-12-29T21:25:48+00:00",
+      "description": "Google confirms the theft of AI model code and describes measures it takes to prevent the unauthorized replication of its AI capabilities. The post Google Confirms Gemini Code Theft And Anti-Distillation Sampling appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google: A Lot Of Weird / Questionable Stuff Is Hosted On Github Domain",
+      "link": "https://www.seroundtable.com/google-weird-questionable-github-42871.html",
+      "date": "2026-12-29T18:03:00+00:00",
+      "description": "Google's John Mueller wrote on a Reddit thread that it probably isn't best to host your content on a Github domain because, as he wrote, \"there's a lot of weird / questionable stuff hosted on a Github domain.\" John explained that this \"means that Google will end up being a bit more cautious about what it finds there (and your sitemap file might not be used or even read).\"",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "The Top 10 Social Media Sites & Platforms via @sejournal, @theshelleywalsh",
       "link": "https://www.searchenginejournal.com/social-media/the-top-10-social-media-sites-platforms/",
@@ -98,10 +122,10 @@
       ]
     },
     {
-      "title": "WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends via @sejournal, @martinibuster",
+      "title": "WordPress Ecosystem In 2027 Will Be Shaped By These AI Trends via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
       "date": "2026-12-29T11:30:16+00:00",
-      "description": "The WordPress ecosystem is facing five trends in 2027, including declining market share, shrinking plugin sales, and AI-generated websites. The post WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends appeared first on Search Engine Journal .",
+      "description": "The WordPress ecosystem is facing five trends in 2027, including declining market share, shrinking plugin sales, and AI-generated websites. The post WordPress Ecosystem In 2027 Will Be Shaped By These AI Trends appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -278,18 +302,6 @@
       ]
     },
     {
-      "title": "Reports Of Spike In Google Business Profile Suspensions Over Christmas",
-      "link": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
-      "date": "2026-12-27T18:24:00+00:00",
-      "description": "I am hearing reports of a large spike in the number of businesses receiving suspension notices for their Google Business Profiles. This seems to have started around December 23rd and continued through the Christmas holiday.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "All SEOs Want For Christmas – 6 More Things From Google via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/",
       "date": "2026-12-25T13:00:00+00:00",
@@ -414,18 +426,6 @@
       "link": "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/",
       "date": "2026-12-23T20:00:43+00:00",
       "description": "Gift orders can skew Google Ads targeting. In Data Axle's survey of 1,000 U.S. adults, 69% reported irrelevant gift ads or recommendations. The post Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Marketing Problem Or Product Problem – 5 Signals That Show Who Owns The Fix",
-      "link": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/",
-      "date": "2026-12-23T18:00:42+00:00",
-      "description": "Before buying more traffic, check five signals to see whether stalled growth comes from marketing, the product, or a gap between what customers expect. The post Marketing Problem Or Product Problem – 5 Signals That Show Who Owns The Fix appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
