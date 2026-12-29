@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-28T19:02:26.398104+00:00",
+  "updatedAt": "2026-12-29T02:24:48.691327+00:00",
   "items": [
+    {
+      "title": "LinkedIn Company Page Rankings Hit In Google Search",
+      "link": "https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html",
+      "date": "2026-12-28T23:50:00+00:00",
+      "description": "Recent Google updates, including the November 2026 core update, the December 2026 core update, and the December 2026 spam update, seem to have taken a toll on LinkedIn's ranking in Google Search. Reports say that LinkedIn company pages took the biggest hit.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Essential WordPress Plugins Worth Installing In 2027 via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/essential-wordpress-plugins-worth-installing-in-2027/599502/",
@@ -134,10 +146,10 @@
       ]
     },
     {
-      "title": "Anthropic Confirms Claude Desktop Spying Was A Test via @sejournal, @martinibuster",
+      "title": "Anthropic Faces Backlash After Confirming Claude Desktop Spying via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/",
       "date": "2026-12-28T09:59:49+00:00",
-      "description": "Claude Desktop reportedly reviewed 153 types of system information. Anthropic says it was looking for people sharing accounts. The post Anthropic Confirms Claude Desktop Spying Was A Test appeared first on Search Engine Journal .",
+      "description": "Claude Desktop reportedly reviewed 153 types of system information. Anthropic says it was looking for people sharing accounts. The post Anthropic Faces Backlash After Confirming Claude Desktop Spying appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -234,18 +246,6 @@
       "link": "https://www.seroundtable.com/bing-continue-exploring-42212.html",
       "date": "2026-12-25T12:21:00+00:00",
       "description": "Microsoft is testing a new box on the Bing Search home page that says \"Continue exploring.\" The box appears to show previous searches and queries the searcher has entered, prompting them to return to those searches to continue exploring those topics.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Bing Tests Underlined Search Descriptions",
-      "link": "https://www.seroundtable.com/bing-testing-underlined-search-descriptions-41579.html",
-      "date": "2026-12-25T12:11:00+00:00",
-      "description": "Microsoft Bing is testing underlining the search descriptions when you hover your mouse cursor over the Bing Search result snippets. I don't think we've seen Bing test this with the description, we have with the title in the snippet but not the description.",
       "source": "Search Engine Roundtable",
       "tags": [
         "Google",
