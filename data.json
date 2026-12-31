@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2026-12-31T06:24:00.345434+00:00",
+  "updatedAt": "2026-12-31T14:54:58.396684+00:00",
   "items": [
+    {
+      "title": "21 SEO Articles From 2026 Worth Reading Again – My Picks As Managing Editor via @sejournal, @theshelleywalsh",
+      "link": "https://www.searchenginejournal.com/top-reads-of-2026-you-should-read-again/601842/",
+      "date": "2026-12-31T13:00:57+00:00",
+      "description": "Shelley Walsh explains why she picked these 21 articles from 2026 and what you can take from each one into 2027. The post 21 SEO Articles From 2026 Worth Reading Again – My Picks As Managing Editor appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google's John Mueller On Removing AI Content From Your Web Site",
+      "link": "https://www.seroundtable.com/google-ai-content-removal-42875.html",
+      "date": "2026-12-31T12:51:00+00:00",
+      "description": "John Mueller from Google provided advice on removing AI-generated content from your website. This was in response to a site that posted over 100,000 AI-generated pages and then began removing the content.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads",
+      "link": "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html",
+      "date": "2026-12-31T12:41:00+00:00",
+      "description": "OpenAI updated its ChatGPT Ads policies and best practices to say it prohibits Instagram URLs for the destination URL of the ads. It now says, \"Advertiser URLs and ad landing pages may not link to Instagram or directly to messaging chats or groups, including through redirects.\"",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "ChatGPT Showing Google's AI Referrer URLs In Search Results",
+      "link": "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html",
+      "date": "2026-12-31T12:35:00+00:00",
+      "description": "OpenAI seems to be copying Google's new AI referrer URL, which is only shown in the Google UK search results. These are shown in the ChatGPT search results, which may imply OpenAI is still copying Google's Search results.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "What We're Watching & Reading At The Search Engine Roundtable - 2026 Edition",
+      "link": "https://www.seroundtable.com/what-were-watching-reading-42853.html",
+      "date": "2026-12-31T12:31:00+00:00",
+      "description": "I've already shared who in the search community we are citing the most often, but beyond that, I wanted to share the websites and sources we are reading and sharing the most across the Search Engine Roundtable in 2026. Most of this content goes not just into stories I cover here but also the daily recaps I put together, which are the most comprehensive daily search marketing newsletter out there - so subscribe.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Top Contributors To The Search Engine Roundtable In 2026",
+      "link": "https://www.seroundtable.com/2026-top-contributors-to-ser-42852.html",
+      "date": "2026-12-31T12:21:00+00:00",
+      "description": "The Search Engine Roundtable is made up of what you, the search community, are talking about. What are you, the search community, noticing in the search results, whether it be ranking changes, user interface changes, or beyond...",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "Most Commented Search Engine Roundtable Articles - 2026 Edition",
+      "link": "https://www.seroundtable.com/most-commented-articles-2026-42851.html",
+      "date": "2026-12-31T12:11:00+00:00",
+      "description": "Here are the most popular articles on the Search Engine Roundtable by number of comments. In other words, these are the articles with the most comments posted in 2026.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Google Ads To Pause Restricted Ads Accounts Without Certification",
       "link": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html",
@@ -50,10 +134,10 @@
       ]
     },
     {
-      "title": "Catch Google Ads Automation Drift Before It Wastes Your Budget",
+      "title": "4 Weekly Google Ads Checks – Catch Automation Drift Before It Wastes Budget",
       "link": "https://www.searchenginejournal.com/catch-google-ads-automation-drift-before-it-wastes-your-budget/598638/",
       "date": "2026-12-30T18:00:04+00:00",
-      "description": "Catch automation drift before you raise your Google Ads budget by checking whether reported returns line up with what customers actually buy. The post Catch Google Ads Automation Drift Before It Wastes Your Budget appeared first on Search Engine Journal .",
+      "description": "Catch automation drift before you raise your Google Ads budget by checking whether reported returns line up with what customers actually buy. The post 4 Weekly Google Ads Checks – Catch Automation Drift Before It Wastes Budget appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
@@ -182,18 +266,6 @@
       ]
     },
     {
-      "title": "Google: A Lot Of Weird / Questionable Stuff Is Hosted On Github Domain",
-      "link": "https://www.seroundtable.com/google-weird-questionable-github-42871.html",
-      "date": "2026-12-29T18:03:00+00:00",
-      "description": "Google's John Mueller wrote on a Reddit thread that it probably isn't best to host your content on a Github domain because, as he wrote, \"there's a lot of weird / questionable stuff hosted on a Github domain.\" John explained that this \"means that Google will end up being a bit more cautious about what it finds there (and your sitemap file might not be used or even read).\"",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "The Top 10 Social Media Sites & Platforms via @sejournal, @theshelleywalsh",
       "link": "https://www.searchenginejournal.com/social-media/the-top-10-social-media-sites-platforms/",
       "date": "2026-12-29T18:00:03+00:00",
@@ -206,18 +278,6 @@
       ]
     },
     {
-      "title": "Daily Search Forum Recap: December 29, 2026",
-      "link": "https://www.seroundtable.com/recap-12-29-2026-42869.html",
-      "date": "2026-12-29T15:00:00+00:00",
-      "description": "Here is a recap of what happened in the search forums today...",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead via @sejournal, @theshelleywalsh",
       "link": "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
       "date": "2026-12-29T13:00:15+00:00",
@@ -227,54 +287,6 @@
         "SEO",
         "AI Search",
         "Ads"
-      ]
-    },
-    {
-      "title": "Google Publisher Center Updates To Pricing & Access, Paywall & Contributions & CTAs",
-      "link": "https://www.seroundtable.com/google-publisher-center-updates-42847.html",
-      "date": "2026-12-29T12:51:00+00:00",
-      "description": "Google made a number of updates to the Google Publisher Center help documentation right before Christmas that cover changes and more details on pricing and access limitation, paywall and contribution monetization features and changes to CTAs.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google AI Mode Tests Location Tags On Product Images",
-      "link": "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html",
-      "date": "2026-12-29T12:41:00+00:00",
-      "description": "Google is testing adding location tags or labels to product images on the AI Mode sponsored results. We have this in the normal search results, and Google even says how many miles away the store is to your location.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Ads Lead Form Assets Adds Minimum Spend Requirements & More",
-      "link": "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html",
-      "date": "2026-12-29T12:31:00+00:00",
-      "description": "Google Ads added a boatload of information to its lead form assets help documentation that explained the eligibility requirements, including spend minimums, how to handle campaigns with multiple goals, customizing the questions and much more.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "Google Shopping Ads Carousel In EU With Participating Sites",
-      "link": "https://www.seroundtable.com/google-shopping-participating-sites-42850.html",
-      "date": "2026-12-29T12:21:00+00:00",
-      "description": "In the European Union, Google rolled out a new Google Shopping Ads carousel where comparison shopping services (CSSs) will now compete to own that carousel. I posted numerous examples of what that looked like back then but now we see an example where Google owned that position and it shows the Google logo and says \"Google with participating sites.\"",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
       ]
     },
     {
@@ -414,18 +426,6 @@
       "link": "https://www.searchenginejournal.com/track-santa-on-christmas-eve-2026-via-norad-google/602634/",
       "date": "2026-12-24T18:00:50+00:00",
       "description": "Santa is on his way, and you can watch him travel across the globe on a live map. The post Track Santa On Christmas Eve 2026 With NORAD And Google appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See via @sejournal, @DuaneForrester",
-      "link": "https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/",
-      "date": "2026-12-24T15:00:25+00:00",
-      "description": "Agent readiness checklists measure what a site publishes. A task test shows whether a customer's agent can actually do business with you. The post An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
