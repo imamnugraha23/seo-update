@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2027-01-01T09:47:47.625924+00:00",
+  "updatedAt": "2027-01-01T18:13:32.159128+00:00",
   "items": [
+    {
+      "title": "Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT & More",
+      "link": "https://www.seroundtable.com/video-01-01-2027-42882.html",
+      "date": "2027-01-01T13:01:00+00:00",
+      "description": "In the 2027 New Year's edition of the SEO video recap, I covered how John Mueller of Google spoke about using tools to get ahead of the affiliate-content-problem. He also explained how to properly remove AI content, and on reverting...",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
+    {
+      "title": "5 SEO Highlights & 5 Lowlights To Remember From 2026 via @sejournal, @MattGSouthern",
+      "link": "https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/",
+      "date": "2027-01-01T13:00:24+00:00",
+      "description": "From AI citations for instruction manuals to a steakhouse in a rank tracker, here are our five SEO highlights and five lowlights of 2026. The post 5 SEO Highlights &#038; 5 Lowlights To Remember From 2026 appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal",
+      "tags": [
+        "SEO",
+        "AI Search",
+        "Ads"
+      ]
+    },
+    {
+      "title": "Google's John Mueller Working On New Year's Day 2027, Again",
+      "link": "https://www.seroundtable.com/google-john-mueller-new-years-day-42883.html",
+      "date": "2027-01-01T11:35:00+00:00",
+      "description": "John Mueller, the Google Search Relations team lead, is once again responding to SEOs and webmasters on New Year's. He does this pretty much every year, like he also does on Christmas, to see if any of the industry needs help during the holidays.",
+      "source": "Search Engine Roundtable",
+      "tags": [
+        "Google",
+        "SEO",
+        "Technical"
+      ]
+    },
     {
       "title": "Google New Year's Day 2027 Doodle",
       "link": "https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html",
@@ -242,30 +278,6 @@
       ]
     },
     {
-      "title": "Google On Reverting A Site Move A Year Later: It's With Risk",
-      "link": "https://www.seroundtable.com/google-reverting-site-move-42862.html",
-      "date": "2026-12-30T12:31:00+00:00",
-      "description": "Google's John Mueller replied to a Reddit thread over the holiday weekend about a site move and how the site wants to move back to its old domain name after a year. He wanted to know whether it violates Google's policy, and it does not. But John Mueller said it comes with some risks.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
-      "title": "You Update Your Business Name In ChatGPT Once Every 60 Days",
-      "link": "https://www.seroundtable.com/chatgpt-business-name-60-days-42803.html",
-      "date": "2026-12-30T12:21:00+00:00",
-      "description": "OpenAI clarified in its help documentation that you can update your business name in the ChatGPT Business Hub once every 60 days. The name change also requires the name to be \"related to the original\" if you want to change it.",
-      "source": "Search Engine Roundtable",
-      "tags": [
-        "Google",
-        "SEO",
-        "Technical"
-      ]
-    },
-    {
       "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster",
       "link": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
       "date": "2026-12-29T21:25:48+00:00",
@@ -414,18 +426,6 @@
       "link": "https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/",
       "date": "2026-12-25T00:52:47+00:00",
       "description": "A Google Search Advocate worries a new affiliate site contains many single-prompt pages that add little to the web, leaving little reason to index them. The post Mueller&#8217;s Worry About A New Affiliate Site: Single-Prompt Pages appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal",
-      "tags": [
-        "SEO",
-        "AI Search",
-        "Ads"
-      ]
-    },
-    {
-      "title": "Google Research Uses Tuples To Evaluate Sources In AI Answers via @sejournal, @martinibuster",
-      "link": "https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/",
-      "date": "2026-12-24T20:21:41+00:00",
-      "description": "Google researchers use tuples to examine how a website's relationships can affect the trustworthiness of AI search answers. The post Google Research Uses Tuples To Evaluate Sources In AI Answers appeared first on Search Engine Journal .",
       "source": "Search Engine Journal",
       "tags": [
         "SEO",
